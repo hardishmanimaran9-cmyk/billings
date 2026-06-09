@@ -1,0 +1,4568 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WeBills Pro by WeBuilds Solution</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=2.0.0" />
+  </head>
+  <body data-language="en" data-shop="singapore">
+    <div class="splash" id="splash" aria-label="Opening screen">
+      <div class="splash-card">
+        <!-- Stage 1: WeBuild Solutions (Hologram & Rendering) -->
+        <div class="splash-stage-1">
+          <div class="hologram-viewport">
+            <div class="sonar-wave"></div>
+            <div class="sonar-wave delay-1"></div>
+
+            <div class="cube-3d-container">
+              <div class="cube-3d">
+                <div class="cube-face front"></div>
+                <div class="cube-face back"></div>
+                <div class="cube-face left"></div>
+                <div class="cube-face right"></div>
+                <div class="cube-face top"></div>
+                <div class="cube-face bottom"></div>
+              </div>
+            </div>
+
+            <div class="webuild-logo-3d">
+              <svg viewBox="0 0 200 120" width="100%" height="100%">
+                <defs>
+                  <linearGradient
+                    id="gradTop"
+                    x1="0%"
+                    y1="0%"
+                    x2="0%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#34d399"></stop>
+                    <stop offset="100%" stop-color="#10b981"></stop>
+                  </linearGradient>
+                  <linearGradient
+                    id="gradBot"
+                    x1="0%"
+                    y1="0%"
+                    x2="0%"
+                    y2="100%"
+                  >
+                    <stop offset="0%" stop-color="#059669"></stop>
+                    <stop offset="100%" stop-color="#064e3b"></stop>
+                  </linearGradient>
+                </defs>
+                <path
+                  d="M 60,70 A 40,40 0 0,1 140,70"
+                  fill="none"
+                  stroke="url(#gradTop)"
+                  stroke-width="8"
+                  stroke-linecap="round"
+                ></path>
+                <path
+                  d="M 75,70 L 75,45 L 90,45 L 90,70 Z"
+                  fill="url(#gradTop)"
+                ></path>
+                <path
+                  d="M 92,70 L 92,25 L 108,25 L 108,70 Z"
+                  fill="url(#gradTop)"
+                ></path>
+                <path
+                  d="M 110,70 L 110,40 L 125,40 L 125,70 Z"
+                  fill="url(#gradTop)"
+                ></path>
+                <text
+                  x="100"
+                  y="105"
+                  font-family="'Plus Jakarta Sans', sans-serif"
+                  font-weight="900"
+                  font-size="44"
+                  fill="url(#gradTop)"
+                  text-anchor="middle"
+                  filter="drop-shadow(0 4px 6px rgba(0,0,0,0.5))"
+                  letter-spacing="-1"
+                >
+                  WB
+                </text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="stage-1-text">
+            <h2 class="webuild-title">WeBuild</h2>
+            <div class="solutions-divider">
+              <span class="line-l"></span>
+              <span class="solutions-tag">SOLUTIONS</span>
+              <span class="line-r"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stage 2: WeBills Pro (Ribbon W & Receipt) -->
+        <div class="splash-stage-2">
+          <div class="ribbon-w-container">
+            <svg
+              viewBox="0 0 200 150"
+              width="100%"
+              height="100%"
+              style="overflow: visible"
+            >
+              <defs>
+                <linearGradient
+                  id="ribbonGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="100%"
+                  y2="0%"
+                >
+                  <stop offset="0%" stop-color="#16a34a"></stop>
+                  <stop offset="50%" stop-color="#22c55e"></stop>
+                  <stop offset="100%" stop-color="#15803d"></stop>
+                </linearGradient>
+                <linearGradient
+                  id="receiptGrad"
+                  x1="0%"
+                  y1="0%"
+                  x2="0%"
+                  y2="100%"
+                >
+                  <stop offset="0%" stop-color="#ffffff"></stop>
+                  <stop offset="100%" stop-color="#f8fafc"></stop>
+                </linearGradient>
+                <filter
+                  id="receiptShadow"
+                  x="-20%"
+                  y="-20%"
+                  width="140%"
+                  height="140%"
+                >
+                  <fedropshadow
+                    dx="0"
+                    dy="8"
+                    stdDeviation="6"
+                    flood-color="#000"
+                    flood-opacity="0.15"
+                  ></fedropshadow>
+                </filter>
+              </defs>
+              <path
+                class="ribbon-path"
+                d="M 30,60 C 40,120 50,140 70,140 C 90,140 100,80 100,50 C 100,80 110,140 130,140 C 150,140 160,120 170,60"
+                fill="none"
+                stroke="url(#ribbonGrad)"
+                stroke-width="26"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+              <g class="receipt-icon" transform="translate(130, 25)">
+                <path
+                  d="M 0,0 L 45,0 L 45,65 L 35,60 L 25,65 L 15,60 L 5,65 L 0,60 Z"
+                  fill="url(#receiptGrad)"
+                  filter="url(#receiptShadow)"
+                ></path>
+                <line
+                  x1="10"
+                  y1="18"
+                  x2="35"
+                  y2="18"
+                  stroke="#16a34a"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                ></line>
+                <line
+                  x1="10"
+                  y1="28"
+                  x2="30"
+                  y2="28"
+                  stroke="#22c55e"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                ></line>
+                <line
+                  x1="10"
+                  y1="38"
+                  x2="20"
+                  y2="38"
+                  stroke="#94a3b8"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                ></line>
+                <text
+                  x="22.5"
+                  y="52"
+                  font-family="'Plus Jakarta Sans', sans-serif"
+                  font-weight="900"
+                  font-size="14"
+                  fill="#16a34a"
+                  text-anchor="middle"
+                >
+                  ₹
+                </text>
+              </g>
+            </svg>
+          </div>
+          <div class="logo-animation-container">
+            <h1 class="webills-title">WEBILLS</h1>
+            <div class="webills-divider"></div>
+            <p class="webills-tagline">BILLING MADE SIMPLE</p>
+          </div>
+        </div>
+      </div>
+      <p class="splash-skip-note">Click to skip</p>
+    </div>
+
+    <section
+      class="login-screen"
+      id="loginScreen"
+      aria-label="WeBills Pro login"
+    >
+      <!-- Modern dual layout left brand banner panel -->
+      <div class="login-visual-container">
+        <div class="login-visual-header">
+          <div class="login-visual-logo-box">
+            <svg viewBox="0 0 100 100" class="login-logo-svg" width="40" height="40">
+              <rect width="100" height="100" rx="22" fill="#10b981"></rect>
+              <path d="M25 35h15l10 35h25" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path>
+              <circle cx="42" cy="78" r="7" fill="#ffffff"></circle>
+              <circle cx="68" cy="78" r="7" fill="#ffffff"></circle>
+            </svg>
+            <div>
+              <span class="logo-title">WeBills <span class="logo-accent">POS</span></span>
+              <span class="logo-subtitle">Smart Billing. Simplified Business.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="login-visual-showcase">
+          <h2 class="welcome-heading">Welcome to<br><span class="welcome-brand">WeBills POS</span></h2>
+          <p class="welcome-desc">Manage your shop, inventory, sales and customers in one place.</p>
+          
+          <!-- Pristine terminal digital rendering -->
+          <div class="pos-terminal-mockup">
+            <div class="terminal-screen">
+              <div class="screen-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="screen-title">WeBills OS v1.2</span>
+              </div>
+              <div class="screen-body">
+                <div class="mock-table">
+                  <div class="mock-row header">
+                    <span>Item</span><span>Qty</span><span>Total</span>
+                  </div>
+                  <div class="mock-row">
+                    <span>Premium Cotton T-Shirt</span><span>2</span><span>₹1,000</span>
+                  </div>
+                  <div class="mock-row">
+                    <span>Wireless Ergonomic Mouse</span><span>1</span><span>₹500</span>
+                  </div>
+                  <div class="mock-divider"></div>
+                  <div class="mock-total">
+                    <span>Total:</span><span class="total-val">₹1,500</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="terminal-base">
+              <div class="drawer-slot"></div>
+              <div class="receipt-paper">
+                <div class="receipt-cut"></div>
+                <div class="receipt-line font-mono">=== WEBILLS ===</div>
+                <div class="receipt-line font-mono">PAID: CASH</div>
+              </div>
+            </div>
+            <div class="terminal-scanner">
+              <div class="scanner-head"></div>
+              <div class="laser-line"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="login-visual-footer">
+          <div class="footer-feature">
+            <span class="feat-icon">📄</span>
+            <span class="feat-label">Easy Billing</span>
+          </div>
+          <div class="footer-feature">
+            <span class="feat-icon">📦</span>
+            <span class="feat-label">Stock Management</span>
+          </div>
+          <div class="footer-feature">
+            <span class="feat-icon">📊</span>
+            <span class="feat-label">Sales Reports</span>
+          </div>
+          <div class="footer-feature">
+            <span class="feat-icon">👥</span>
+            <span class="feat-label">Customer Management</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Modern dual layout right credential form card -->
+      <div class="login-form-container">
+        <!-- Top row for language -->
+        <div class="login-lang-row">
+          <label for="loginLanguage" class="lang-lbl" data-i18n="language">Language</label>
+          <div class="lang-select-wrapper">
+            <select id="loginLanguage">
+              <option value="en">English 🌐</option>
+              <option value="ta">Tamil (தமிழ்)</option>
+              <option value="hi">Hindi (हिंदी)</option>
+              <option value="te">Telugu (తెలుగు)</option>
+              <option value="ml">Malayalam (മലയാളം)</option>
+              <option value="kn">Kannada (ಕന്നഡ)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic shop billing status summary -->
+        <div class="login-card-inner">
+          <div class="form-header-block">
+            <h1 class="form-main-title">Login to <span class="text-green-600 font-bold">Your Account</span></h1>
+            <p class="form-subtitle">Sign in to continue to your POS account</p>
+          </div>
+
+          <!-- Credentials and shop fields block -->
+          <div class="credential-fields-block">
+            <div class="form-control">
+              <label for="loginGstin" id="loginGstinLabel" class="block text-sm font-medium text-slate-700 mb-1">GST Number (Lookup)</label>
+              <div class="input-icon-wrapper">
+                <span class="input-icon">📑</span>
+                <input
+                  id="loginGstin"
+                  type="text"
+                  placeholder="Enter GSTIN (e.g. 33ABCDE1234F1Z5)"
+                  maxlength="15"
+                />
+              </div>
+              <div id="loginShopDetailsBox" class="login-shop-details-box" style="display: none; margin-top: 8px; padding: 12px; background: rgba(16, 185, 129, 0.08); border: 1.5px solid rgba(16, 185, 129, 0.2); border-radius: 8px; font-size: 12px; color: var(--ink);">
+                <div style="font-weight: 800; color: #059669; text-transform: uppercase; margin-bottom: 4px; display: flex; align-items: center; gap: 5px;">
+                  <span>🏪</span> <span id="loginDetectedShopName">Singapore Shoppee</span>
+                </div>
+                <div>Owner: <strong id="loginDetectedShopOwner">-</strong></div>
+                <div>Area: <strong id="loginDetectedShopArea">-</strong></div>
+                <div style="margin-top: 4px; font-size: 10.5px; opacity: 0.85; font-style: italic;">Credentials pre-filled. Logging in will load this shop and go to Profile.</div>
+              </div>
+            </div>
+
+            <div class="form-control">
+              <label for="loginShopName" id="loginShopNameLabel" class="block text-sm font-medium text-slate-700 mb-1">Shop Name</label>
+              <div class="input-icon-wrapper">
+                <span class="input-icon">🏪</span>
+                <input
+                  id="loginShopName"
+                  type="text"
+                  placeholder="Enter your shop name"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-control">
+              <label for="loginUsername" id="loginUsernameLabel" data-i18n="username">Email / Mobile</label>
+              <div class="input-icon-wrapper">
+                <span class="input-icon">👤</span>
+                <input
+                  id="loginUsername"
+                  autocomplete="username"
+                  type="text"
+                  value="singapore"
+                  placeholder="Enter email or mobile number"
+                />
+              </div>
+            </div>
+
+            <div class="form-control">
+              <div class="password-label-row flex justify-between items-center w-full mb-1">
+                <label for="loginPassword" id="loginPasswordLabel" data-i18n="password" style="margin:0;">Password</label>
+                <button type="button" class="forgot-pass-link text-xs text-green-600 hover:underline" onclick="showToast('Demo Accounts use password: webills123')">Forgot Password?</button>
+              </div>
+              <div class="input-icon-wrapper">
+                <span class="input-icon">🔒</span>
+                <input
+                  id="loginPassword"
+                  autocomplete="current-password"
+                  type="password"
+                  value="webills123"
+                  placeholder="Enter your password"
+                />
+                <button type="button" class="password-eye-toggle-btn" onclick="const p = document.querySelector('#loginPassword'); p.type = p.type === 'password' ? 'text' : 'password'; this.textContent = p.type === 'password' ? '👁️' : '🙈'">👁️</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Remember me checkbox selector -->
+          <div class="login-options-row">
+            <label class="remember-me-checkbox">
+              <input type="checkbox" checked />
+              <span>Remember Me</span>
+            </label>
+          </div>
+
+          <!-- Submission action buttons -->
+          <div class="form-actions-block">
+            <button
+              class="primary-button login-btn full"
+              id="loginSubmit"
+              type="button"
+              data-i18n="openDashboard"
+            >
+              Login
+            </button>
+            <span class="status-pill hidden shadow-sm" id="loginStatus" data-i18n="loginStatus">Demo ready</span>
+            <p class="login-message" id="loginMessage" data-i18n="loginHelp" style="text-align: center; font-size: 11.5px; opacity: 0.8;">
+              Demo password for both shops: <strong>webills123</strong>
+            </p>
+          </div>
+
+          <!-- Google authentication option -->
+          <div class="signup-divider">
+            <span data-i18n="signupDivider">or</span>
+          </div>
+
+          <button class="google-login-btn hover:bg-slate-50 transition" type="button" onclick="showToast('Google Sign-In is loaded and configured for production counters!')">
+            <svg width="18" height="18" viewBox="0 0 24 24" class="google-logo-svg" style="display:inline-block; margin-right:8px; vertical-align:middle;">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v3.92h6.69c-.29 1.5-.1.3-1.12 2.33L21 21c2.4-2.2 3.75-5.5 3.75-8.73z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.87-3c-1.08.72-2.45 1.16-4.06 1.16-3.11 0-5.74-2.11-6.68-4.96L1.2 17.3c2 3.97 6.1 6.7 10.8 6.7z"/>
+              <path fill="#FBBC05" d="M5.32 14.29a7.2 7.2 0 0 1 0-4.58L1.2 6.55A11.94 11.94 0 0 0 0 12c0 1.95.47 3.8 1.2 5.45l4.12-3.16z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.3 0 3.2 2.73 1.2 6.55l4.12 3.16c.94-2.85 3.57-4.96 6.68-4.96z"/>
+            </svg>
+            Login with Google
+          </button>
+
+          <!-- Alternative creation flow spacer -->
+          <div class="no-account-signup-footer">
+            Don't have an account? <button class="toggle-signup-form-btn text-green-600 font-bold hover:underline" type="button" onclick="const g = document.querySelector('.signup-grid'); g.style.display = g.style.display === 'none' ? 'grid' : 'none'; this.textContent = g.style.display === 'none' ? 'Sign Up' : 'Hide Form'">Sign Up</button>
+          </div>
+
+          <!-- Hidden Signup dropdown structure -->
+          <div class="signup-grid" style="display: none; border: 1.5px dashed #cbd5e1; padding: 16px; border-radius: 8px; margin-top: 14px; background: #fafafa;">
+            <h3 style="margin-top:0; font-size:14px; font-weight:800; color:#1e293b;">Create New Shop POS</h3>
+            <label for="signupShopName" data-i18n="signupShopName"
+              >Shop name</label
+            >
+            <input
+              id="signupShopName"
+              autocomplete="organization"
+              placeholder="Example: MY COMPUTER SHOP"
+              type="text"
+            />
+
+            <label for="signupEmail" data-i18n="signupEmail">Owner email</label>
+            <input
+              id="signupEmail"
+              autocomplete="email"
+              placeholder="owner@example.com"
+              type="email"
+            />
+
+            <label for="signupPassword" data-i18n="signupPassword"
+              >Create password</label
+            >
+            <input
+              id="signupPassword"
+              autocomplete="new-password"
+              placeholder="Minimum 6 characters"
+              type="password"
+            />
+
+            <button
+              class="ghost-button full"
+              id="signupSubmit"
+              type="button"
+              data-i18n="signupButton"
+              style="margin-top: 10px; background: #fff;"
+            >
+              Create account and open POS
+            </button>
+            <p class="login-message" id="signupMessage" data-i18n="signupHelp" style="margin-top: 8px; font-size: 11px;">
+              New shops start with clean, custom database templates and live smart POS
+              features.
+            </p>
+          </div>
+        </div>
+
+        <div class="login-footer">
+          <p>© 2024 WeBills POS. All rights reserved.</p>
+          <div class="policy-links">
+            <a href="#" onclick="showToast('Privacy Policy')">Privacy Policy</a>
+            <a href="#" onclick="showToast('Terms & Conditions')">Terms & Conditions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="app-layout locked" id="appLayout">
+      <aside class="sidebar" aria-label="Main navigation">
+        <div
+          class="brand"
+          id="sidebarBrandBlock"
+          style="gap: 12px; cursor: pointer"
+          title="Open Shop Profile"
+        >
+          <svg
+            viewBox="0 0 150 150"
+            width="36"
+            height="36"
+            style="
+              flex-shrink: 0;
+              filter: drop-shadow(0 4px 12px rgba(37, 99, 235, 0.45));
+            "
+          >
+            <rect width="150" height="150" rx="36" fill="#0f172a"></rect>
+            <path
+              d="M 32,55 C 28,78 38,100 52,100 C 65,100 70,70 76,55 C 82,40 92,70 98,85 C 102,94 108,96 114,94"
+              fill="none"
+              stroke="url(#wRibbonGrad)"
+              stroke-width="16"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            ></path>
+            <path
+              d="M 92,85 L 110,52 C 114,44 122,44 125,54 L 105,92 Z"
+              fill="url(#receiptGrad)"
+            ></path>
+            <text
+              x="111"
+              y="64"
+              fill="#0284c7"
+              font-family="'Plus Jakarta Sans', sans-serif"
+              font-weight="900"
+              font-size="12"
+              transform="rotate(-15, 111, 64)"
+            >
+              ₹
+            </text>
+          </svg>
+          <div>
+            <strong
+              style="letter-spacing: -0.3px; font-weight: 800; font-size: 15px"
+              >WeBills Pro</strong
+            >
+            <span
+              id="brandShopName"
+              style="font-size: 10px; opacity: 0.75; letter-spacing: 0.2px"
+              >Wait...</span
+            >
+          </div>
+        </div>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          type="button"
+          aria-label="Toggle Navigation"
+          style="display: none"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+
+        <nav class="nav">
+          <button
+            class="nav-item active"
+            data-view="pos"
+            type="button"
+            data-i18n="navPos"
+          >
+            <span>01</span>POS Counter
+          </button>
+          <button
+            class="nav-item"
+            data-view="voice"
+            type="button"
+            data-i18n="navVoice"
+          >
+            <span>02</span>Voice Invoice
+          </button>
+          <button
+            class="nav-item"
+            data-view="scanner"
+            type="button"
+            data-i18n="navScanner"
+          >
+            <span>03</span>Photo Scan
+          </button>
+          <button
+            class="nav-item"
+            data-view="inventory"
+            type="button"
+            data-i18n="navInventory"
+          >
+            <span>04</span>Stock Master
+          </button>
+          <button
+            class="nav-item"
+            data-view="customers"
+            type="button"
+            data-i18n="navCustomers"
+          >
+            <span>05</span>Customers
+          </button>
+          <button
+            class="nav-item"
+            data-view="dead"
+            type="button"
+            data-i18n="navDead"
+          >
+            <span>06</span>Dead Stock Killer
+          </button>
+          <button
+            class="nav-item"
+            data-view="reports"
+            type="button"
+            data-i18n="navReports"
+          >
+            <span>07</span>Daily Reports
+          </button>
+          <button
+            class="nav-item"
+            data-view="cancel"
+            type="button"
+            data-i18n="navCancel"
+          >
+            <span>08</span>Cancel Bill
+          </button>
+          <button
+            class="nav-item"
+            data-view="advisor"
+            type="button"
+            data-i18n="navAdvisor"
+          >
+            <span>AI</span>Owner Advisor
+          </button>
+        </nav>
+        
+        <!-- Sidebar Monthly Sales Chart -->
+        <div class="sidebar-chart" style="margin: auto 16px 16px; padding: 12px; background: rgba(255, 255, 255, 0.05); border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.1);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+            <span style="font-size: 11px; font-weight: 600; color: #cbd5e1; text-transform: uppercase;">Monthly Sales</span>
+            <span style="cursor: pointer; opacity: 0.7;">✖</span>
+          </div>
+          <div style="height: 60px; display: flex; align-items: flex-end; gap: 4px; padding-bottom: 4px; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+            <div style="flex: 1; background: #38bdf8; height: 30%; border-radius: 2px 2px 0 0;"></div>
+            <div style="flex: 1; background: #38bdf8; height: 50%; border-radius: 2px 2px 0 0;"></div>
+            <div style="flex: 1; background: #38bdf8; height: 40%; border-radius: 2px 2px 0 0;"></div>
+            <div style="flex: 1; background: #38bdf8; height: 80%; border-radius: 2px 2px 0 0;"></div>
+            <div style="flex: 1; background: #38bdf8; height: 60%; border-radius: 2px 2px 0 0;"></div>
+            <div style="flex: 1; background: #38bdf8; height: 90%; border-radius: 2px 2px 0 0;"></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-top: 4px; font-size: 9px; color: #64748b;">
+            <span>1</span>
+            <span>10</span>
+            <span>20</span>
+            <span>30</span>
+          </div>
+        </div>
+
+        <div
+          class="db-card"
+          id="dbCardIndicator"
+          style="cursor: pointer"
+          title="Show Database Details"
+        >
+          <span class="status-dot"></span>
+          <div>
+            <strong id="dbMode">Connecting</strong>
+            <p id="dbHint">Loading database status...</p>
+          </div>
+        </div>
+      </aside>
+
+      <main class="app-shell">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow" id="topProductLine" data-i18n="appLine">
+              WeBills Pro by WeBuilds Solution
+            </p>
+            <h1 id="viewTitle">SINGAPORE SHOPPEE POS</h1>
+          </div>
+          <div
+            class="top-actions"
+            style="display: flex; gap: 12px; align-items: center"
+          >
+            <select
+              class="language-select"
+              id="appLanguage"
+              aria-label="Application language"
+            >
+              <option value="en">English (default)</option>
+              <option value="ta">Tamil (தமிழ்)</option>
+              <option value="hi">Hindi (हिंदी)</option>
+              <option value="te">Telugu (తెలుగు)</option>
+              <option value="ml">Malayalam (മലയാളം)</option>
+              <option value="kn">Kannada (ಕന്നഡ)</option>
+            </select>
+            <!-- Logout persists on top for secure exit -->
+            <button
+              class="ghost-button"
+              id="logoutButton"
+              type="button"
+              style="
+                border-color: rgba(239, 68, 68, 0.4);
+                color: #ef4444;
+                font-weight: 700;
+              "
+            >
+              Logout ↩
+            </button>
+          </div>
+        </header>
+
+        <section class="view active" id="pos">
+          <!-- Mobile Custom Green Header -->
+          <header class="mobile-app-header">
+            <button class="mobile-header-icon-btn" type="button" onclick="document.querySelector('.sidebar').classList.add('active-menu');" aria-label="Open navigation menu">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </button>
+            <span class="mobile-brand-title">WeBills POS</span>
+            <button class="mobile-header-icon-btn" type="button" onclick="switchView('reports')" aria-label="Show historical invoices">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </button>
+          </header>
+
+          <!-- POS Counter Desktop Toolbar -->
+          <div class="pos-desktop-toolbar">
+            <div class="toolbar-brand-desc">
+              <span class="badge">⚡ Counter Control Desk</span>
+              <h3>Configure Language &amp; Save Invoice</h3>
+            </div>
+            <div class="toolbar-actions">
+              <button class="ghost-button" id="newBill" type="button">
+                Restart counter (New)
+              </button>
+              <button class="ghost-button" id="printBillTop" type="button">
+                Print bill
+              </button>
+              <button class="primary-button" id="saveBillTop" type="button" onclick="document.getElementById('saveBill').click()">
+                Save invoice
+              </button>
+            </div>
+          </div>
+
+          <!-- Dynamic Dual-Design Split Workspace Layout -->
+          <div class="counter-grid">
+            
+            <!-- LEFT COLUMN: Main Invoice Creation Area -->
+            <div class="pos-billing-main" style="display: flex; flex-direction: column; gap: 16px;">
+              <section class="panel bill-panel bill-lines-container" style="min-height: 500px;">
+                <div class="pos-billing-toolbar" style="margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--line);">
+                  <h2 style="font-size: 22px; margin: 0 0 16px; color: var(--nav); font-weight: 700;">Create Sales Invoice</h2>
+                  <div style="display: flex; gap: 24px; align-items: center; width: 100%; background: var(--paper); padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid var(--line);">
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                      <label for="customerSearchInput" data-i18n="customer" style="font-size: 13px; font-weight: 600; color: var(--muted);">Customer:</label>
+                      <div class="customer-combo-container" style="position: relative; width: 250px;">
+                        <input
+                          id="customerSearchInput"
+                          type="text"
+                          placeholder="Ramesh Traders"
+                          autocomplete="off"
+                          class="pos-input-dark"
+                          style="background: #ffffff; border: 1px solid var(--line-strong); color: var(--ink); width: 100%;"
+                        />
+                        <button
+                          class="combo-clear-btn"
+                          id="clearCustomerBtn"
+                          type="button"
+                          style="position: absolute; right: 8px; top: 50%; transform: translateY(-50%); background: none; border: none; color: rgba(0, 0, 0, 0.4); cursor: pointer; display: none; font-size: 11px;"
+                        >✕</button>
+                        <select id="customerSelect" style="display: none"></select>
+                        <div
+                          id="customerComboDropdown"
+                          class="customer-combo-dropdown"
+                          style="display: none; position: absolute; top: calc(100% + 4px); left: 0; right: 0; z-index: 1100; background: #ffffff; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); max-height: 250px; overflow-y: auto; box-shadow: var(--shadow); padding: 4px 0;"
+                        ></div>
+                      </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 12px; align-items: center;">
+                      <label style="font-size: 13px; font-weight: 600; color: var(--muted);">Invoice No:</label>
+                      <input type="text" id="invoiceNoInput" value="INV-00123" readonly style="width: 140px; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); font-size: 13px; background: #ffffff; color: var(--ink);" />
+                      <button type="button" style="padding: 8px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: #ffffff; cursor: pointer; color: var(--muted);">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                  <!-- Row 2: Barcode input + Add Item button -->
+
+                </div>
+
+                <!-- Lines items rows -->
+                <div class="line-table-wrap">
+                  <table class="line-table" style="width: 100% !important; min-width: unset !important; table-layout: fixed;">
+                    <thead>
+                      <tr>
+                        <th style="width: 40px; text-align: center;"><input type="checkbox" checked /></th>
+                        <th style="width: auto">Item</th>
+                        <th class="num-col" style="width: 100px">Qty</th>
+                        <th class="num-col" style="width: 120px">Rate</th>
+                        <th class="num-col" style="width: 80px">GST</th>
+                        <th class="num-col" style="width: 120px">Total</th>
+                        <th style="width: 40px"></th>
+                      </tr>
+                    </thead>
+                    <tbody id="billRows"></tbody>
+                  </table>
+                  
+                  <div style="display: flex; justify-content: flex-end; margin-top: 16px;">
+                    <button id="addManualItemBtn" type="button" style="padding: 8px 16px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: #f8fafc; color: var(--ink); font-weight: 600; font-size: 13px; cursor: pointer;">
+                      Add Item
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <!-- RIGHT COLUMN: Summary and Actions -->
+            <div class="pos-billing-sidebar" style="display: flex; flex-direction: column; gap: 16px;">
+              <aside class="panel checkout-panel checkout-totals-container" style="padding: 0; overflow: hidden; background: #ffffff;">
+                <div style="background: var(--nav); color: #ffffff; padding: 14px 20px;">
+                  <h2 style="margin: 0; font-size: 16px; font-weight: 600;">Summary</h2>
+                </div>
+                <div style="padding: 20px;">
+                  <div class="totals-table-summary" style="display: flex; flex-direction: column; gap: 16px;">
+                    <div class="total-summary-row" style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 500; color: var(--ink);">
+                      <span>Subtotal:</span>
+                      <strong id="subtotal">₹0.00</strong>
+                    </div>
+                    <div class="total-summary-row" style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 500; color: var(--ink);">
+                      <span>Discount:</span>
+                      <strong id="discountTotal">₹0.00</strong>
+                    </div>
+                    <div class="total-summary-row" style="display: flex; justify-content: space-between; font-size: 14px; font-weight: 500; color: var(--ink);">
+                      <span>GST:</span>
+                      <strong id="taxTotal">₹0.00</strong>
+                    </div>
+                    <hr style="border: 0; border-top: 1px solid var(--line); margin: 4px 0;" />
+                    <div class="total-summary-row-grand" style="display: flex; justify-content: space-between; font-size: 16px; font-weight: 700; color: var(--ink);">
+                      <span>Grand Total:</span>
+                      <strong id="grandTotal">₹0.00</strong>
+                    </div>
+                  </div>
+                </div>
+              </aside>
+
+              <!-- Action Buttons -->
+              <aside class="panel" style="padding: 20px; background: #ffffff;">
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                  <button class="primary-button" id="savePrintBtn" type="button" style="width: 100%; height: 44px; font-size: 15px; font-weight: 600; background: #1e293b; color: #ffffff; border: none; border-radius: var(--radius-sm);">
+                    Save & Print
+                  </button>
+                  <button class="primary-button" id="saveSendBtn" type="button" style="width: 100%; height: 44px; font-size: 15px; font-weight: 600; background: var(--blue); color: #ffffff; border: none; border-radius: var(--radius-sm);">
+                    Save & Send
+                  </button>
+                  
+                  <div style="display: none;">
+                    <!-- Hidden original buttons to hook logic to -->
+                    <button id="saveBill" type="button"></button>
+                    <button id="printBill" type="button"></button>
+                    <button id="shareBill" type="button"></button>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <!-- Bottom statistics status reporting blocks -->
+          <section class="signal-strip">
+            <article>
+              <strong id="todaySales">Rs.0</strong><span data-i18n="todaySales">Today sales</span>
+            </article>
+            <article>
+              <strong id="invoiceCount">0</strong><span data-i18n="invoicesSaved">Invoices saved</span>
+            </article>
+            <article>
+              <strong id="lowStock">0</strong><span data-i18n="lowStockAlerts">Low stock alerts</span>
+            </article>
+            <article>
+              <strong id="gstCollected">Rs.0</strong><span data-i18n="gstCollected">GST collected</span>
+            </article>
+          </section>
+        </section>
+
+        <section class="view" id="voice">
+          <div class="studio-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Live feature 01</p>
+                  <h2>Voice-to-invoice engine</h2>
+                </div>
+                <span class="status-pill" id="voiceStatus">Ready</span>
+              </div>
+              <div class="voice-console">
+                <div class="mic-orb" id="micOrb"><span></span></div>
+                <div>
+                  <button class="primary-button" id="startVoice" type="button">
+                    Allow mic and speak
+                  </button>
+                  <p id="voiceSupport">
+                    Chrome microphone speech recognition is checked when this
+                    screen opens.
+                  </p>
+                </div>
+              </div>
+              <label for="voiceLanguage">Voice language</label>
+              <select id="voiceLanguage">
+                <option value="en-IN">English</option>
+                <option value="ta-IN">Tamil</option>
+                <option value="hi-IN">Hindi</option>
+                <option value="te-IN">Telugu</option>
+                <option value="ml-IN">Malayalam</option>
+                <option value="kn-IN">Kannada</option>
+              </select>
+              <div class="voice-language-note">
+                Local-language number words and product names are mapped
+                into invoice lines.
+              </div>
+              <label for="voiceText">Spoken order text</label>
+              <textarea id="voiceText">
+Bill Walk-in: 2 Milk Carton, 1 Bread Loaf, 3 Green Tea. Cash payment.</textarea
+              >
+              <div class="split-buttons">
+                <button class="primary-button" id="parseVoice" type="button">
+                  Convert to POS bill
+                </button>
+                <button class="ghost-button" id="voiceSample" type="button">
+                  Load retail sample
+                </button>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Matched output</p>
+                  <h2>AI invoice lines</h2>
+                </div>
+              </div>
+              <div class="ai-result" id="voiceResult"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="scanner">
+          <div class="scanner-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Live OCR workflow</p>
+                  <h2>Photo scan to bill or inventory</h2>
+                </div>
+                <span class="status-pill" id="scanStatus">Waiting</span>
+              </div>
+              <div class="scan-mode" id="scanMode">
+                <button
+                  class="scan-tab active"
+                  data-scan-mode="sales"
+                  type="button"
+                >
+                  Photo to POS bill
+                </button>
+                <button
+                  class="scan-tab"
+                  data-scan-mode="purchase"
+                  type="button"
+                >
+                  Purchase bill to inventory
+                </button>
+              </div>
+              <label
+                class="upload-zone"
+                id="uploadZone"
+                for="billUpload"
+                style="cursor: pointer; position: relative"
+              >
+                <input
+                  id="billUpload"
+                  type="file"
+                  accept="image/*,.pdf"
+                  multiple=""
+                  style="
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    opacity: 0;
+                    cursor: pointer;
+                    z-index: 10;
+                  "
+                />
+                <div id="uploadPreview" style="position: relative; z-index: 1">
+                  <div style="font-size: 32px; margin-bottom: 8px">📸</div>
+                  <strong>Tap here to Choose Bill Photos</strong>
+                  <span
+                    >Select one or more invoice pages to batch-scan them.</span
+                  >
+                  <button
+                    type="button"
+                    class="ghost-button"
+                    style="margin-top: 12px; pointer-events: none"
+                  >
+                    Browse Files
+                  </button>
+                </div>
+              </label>
+              <div class="split-buttons">
+                <button
+                  class="primary-button"
+                  id="scanPurchaseBill"
+                  type="button"
+                >
+                  Scan uploaded file
+                </button>
+                <button
+                  class="ghost-button"
+                  id="confirmInventory"
+                  type="button"
+                >
+                  Confirm inventory update
+                </button>
+              </div>
+              <div class="scan-results" id="scanResults"></div>
+            </section>
+
+            <section class="panel visual-panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Live extraction</p>
+                  <h2>Bill photo becomes stock or invoice lines</h2>
+                </div>
+              </div>
+              <div class="ocr-visual" aria-label="OCR extraction preview">
+                <div class="phone-frame">
+                  <div class="scan-light"></div>
+                  <div class="receipt-paper">
+                    <b>MAIN DISTRIBUTOR</b>
+                    <span>Premium Cotton T-Shirt x 12</span>
+                    <span>Wireless Ergonomic Mouse x 8</span>
+                    <span>USB-C Hub x 6</span>
+                    <strong>GST Rs.1,440</strong>
+                  </div>
+                </div>
+                <div class="extract-stack">
+                  <article>
+                    <b>OCR</b><span>Text detected from uploaded photo/PDF</span>
+                  </article>
+                  <article>
+                    <b>Item match</b
+                    ><span>Barcode, stock, GST, cost and MRP mapped</span>
+                  </article>
+                  <article>
+                    <b>Action</b
+                    ><span>Add to POS bill or confirm inventory update</span>
+                  </article>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="inventory">
+          <section class="panel">
+            <div
+              class="panel-head"
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 12px;
+                border-bottom: 2px solid #10b981;
+                padding-bottom: 12px;
+                margin-bottom: 18px;
+              "
+            >
+              <div>
+                <p class="eyebrow" style="color: #10b981; font-weight: 800">
+                  Smart stock master
+                </p>
+                <h2 style="margin: 0; font-size: 16px">
+                  Products, categories, pricing, and stock metrics
+                </h2>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  gap: 10px;
+                  align-items: center;
+                  flex-wrap: wrap;
+                "
+              >
+                <input
+                  id="inventorySearch"
+                  type="search"
+                  placeholder="Search products, barcode, category"
+                  style="
+                    margin: 0;
+                    min-width: 240px;
+                    border-radius: 6px;
+                    padding: 8px 12px;
+                  "
+                />
+                <button
+                  class="primary-button"
+                  id="addNewProductBtn"
+                  type="button"
+                  style="
+                    background: linear-gradient(
+                      135deg,
+                      #10b981 0%,
+                      #059669 100%
+                    ) !important;
+                    color: #fff;
+                    font-weight: 700;
+                    font-size: 12.5px;
+                    height: 38px;
+                    padding: 0 16px;
+                    border: none;
+                    border-radius: 6px;
+                    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.25);
+                    display: flex;
+                    align-items: center;
+                    gap: 6px;
+                    cursor: pointer;
+                  "
+                  data-i18n="addNewProduct"
+                >
+                  <span>➕</span> Add New Product
+                </button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Product</th>
+                    <th>Barcode</th>
+                    <th>Serial/batch</th>
+                    <th class="num-col">Stock</th>
+                    <th class="num-col">MRP</th>
+                    <th class="num-col">Cost</th>
+                    <th>Warranty</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="inventoryRows"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="panel" style="margin-top: 24px">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Audit Activity Tracker</p>
+                <h2>Inventory Uploads &amp; Scans Records</h2>
+              </div>
+              <button
+                class="ghost-button"
+                id="refreshInventoryRecords"
+                type="button"
+                style="font-size: 11px; padding: 4px 8px"
+              >
+                🔄 Refresh Logs
+              </button>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Uploaded Date &amp; Day</th>
+                    <th>Time</th>
+                    <th>Supplier / Event</th>
+                    <th class="num-col">Confidence</th>
+                    <th class="num-col">Total Cost</th>
+                    <th>Scanned Products &amp; Quantities</th>
+                  </tr>
+                </thead>
+                <tbody id="inventoryRecordsRows">
+                  <tr class="empty-row">
+                    <td colspan="6">
+                      No inventory records available yet or database loading...
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </section>
+
+        <section class="view" id="customers">
+          <div class="studio-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Live feature 09</p>
+                  <h2 data-i18n="titleCustomers">Customer behaviour AI</h2>
+                </div>
+              </div>
+              <div class="customer-list" id="customerRows"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow">Credit and reminders</p>
+                  <h2>Auto WhatsApp actions</h2>
+                </div>
+              </div>
+              <div class="insight-list" id="customerInsights"></div>
+            </section>
+          </div>
+        </section>
+
+        <section
+          class="view"
+          id="dead"
+          style="background: #f0fdf4; padding: 24px"
+        >
+          <div class="report-grid" style="gap: 24px; width: 100%">
+            <!-- Left Panel: Stagnant Stock List with pristine green/white design -->
+            <section
+              class="panel"
+              style="
+                background: #ffffff;
+                border: 2.5px solid #10b981;
+                border-radius: 16px;
+                padding: 24px;
+                color: #1e293b;
+                box-shadow: 0 10px 15px -3px rgba(6, 78, 59, 0.04);
+              "
+            >
+              <div
+                class="panel-head"
+                style="
+                  border-bottom: 2px solid #10b981;
+                  padding-bottom: 12px;
+                  margin-bottom: 16px;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="
+                      color: #047857;
+                      font-weight: 800;
+                      text-transform: uppercase;
+                    "
+                    data-i18n="deadTitle1"
+                  >
+                    STAGNANT CAPITAL RECOVERY
+                  </p>
+                  <h2
+                    style="
+                      margin: 0;
+                      color: #0f172a;
+                      font-size: 20px;
+                      font-weight: 900;
+                    "
+                    data-i18n="deadSub1"
+                  >
+                    Dead Stock Killer &amp; Clearance
+                  </h2>
+                </div>
+                <span
+                  class="status-pill"
+                  id="deadStockTitleBadge"
+                  style="
+                    background: #fee2e2;
+                    color: #dc2626;
+                    font-weight: 800;
+                    border: 1.5px solid #fca5a5;
+                  "
+                  >Action required</span
+                >
+              </div>
+              <p
+                style="
+                  font-size: 13px;
+                  color: #475569;
+                  margin-bottom: 18px;
+                  line-height: 1.5;
+                "
+              >
+                These products have been stagnant on the shelf for over 45 days.
+                Convert them back into active capital before they lose
+                depreciation value.
+              </p>
+
+              <div style="overflow-x: auto">
+                <table
+                  class="data-table"
+                  style="width: 100%; border-collapse: collapse"
+                >
+                  <thead>
+                    <tr
+                      style="
+                        background: #f0fdf4;
+                        border-bottom: 2px solid #10b981;
+                      "
+                    >
+                      <th
+                        style="
+                          padding: 12px 8px;
+                          text-align: left;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Product
+                      </th>
+                      <th
+                        style="
+                          padding: 12px 8px;
+                          text-align: left;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Barcode
+                      </th>
+                      <th
+                        class="num-col"
+                        style="
+                          padding: 12px 8px;
+                          text-align: right;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Stock
+                      </th>
+                      <th
+                        class="num-col"
+                        style="
+                          padding: 12px 8px;
+                          text-align: right;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Current Price
+                      </th>
+                      <th
+                        class="num-col"
+                        style="
+                          padding: 12px 8px;
+                          text-align: right;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Shelf Days
+                      </th>
+                      <th
+                        style="
+                          padding: 12px 8px;
+                          text-align: center;
+                          color: #047857;
+                          font-weight: 800;
+                          font-size: 11px;
+                          text-transform: uppercase;
+                        "
+                      >
+                        Action
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="deadStockList" style="font-size: 13px">
+                    <!-- Dynamically populated from app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- Right Panel: Smart clearance actions styled in green-white combination theme -->
+            <section
+              class="panel"
+              style="
+                background: #ffffff;
+                border: 2.5px solid #10b981;
+                border-radius: 16px;
+                padding: 24px;
+                color: #1e293b;
+                box-shadow: 0 10px 15px -3px rgba(6, 78, 59, 0.04);
+              "
+            >
+              <div
+                class="panel-head"
+                style="
+                  border-bottom: 2px solid #10b981;
+                  padding-bottom: 12px;
+                  margin-bottom: 16px;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="
+                      color: #047857;
+                      font-weight: 800;
+                      text-transform: uppercase;
+                    "
+                    data-i18n="deadTitle2"
+                  >
+                    Clearance Strategy
+                  </p>
+                  <h2
+                    style="
+                      margin: 0;
+                      color: #0f172a;
+                      font-size: 20px;
+                      font-weight: 900;
+                    "
+                    data-i18n="deadSub2"
+                  >
+                    Smart Clearance Autopilot
+                  </h2>
+                </div>
+              </div>
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 18px;
+                  margin-top: 10px;
+                "
+              >
+                <div
+                  style="
+                    padding: 18px;
+                    background: #f0fdf4;
+                    border-radius: 12px;
+                    border: 1.5px solid #10b981;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #047857;
+                      display: block;
+                      font-size: 14px;
+                      margin-bottom: 8px;
+                    "
+                    >💡 AI Suggested Clearance Bundles</strong
+                  >
+                  <ul
+                    style="
+                      padding-left: 18px;
+                      color: #1e293b;
+                      font-size: 13px;
+                      line-height: 1.6;
+                      margin: 0;
+                      display: flex;
+                      flex-direction: column;
+                      gap: 8px;
+                    "
+                  >
+                    <li>
+                      Pair slow-moving items with related accessories to create a high-value combo package.
+                    </li>
+                    <li>
+                      Offer complementary companion goods together for bundle promotions.
+                    </li>
+                    <li>
+                      Bundle slower stock items with high-velocity primary products at a slight discount.
+                    </li>
+                  </ul>
+                </div>
+                <div
+                  style="
+                    padding: 18px;
+                    background: #ffffff;
+                    border-radius: 12px;
+                    border: 1.5px solid #cbd5e1;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #475569;
+                      display: block;
+                      font-size: 13.5px;
+                      margin-bottom: 4px;
+                      font-weight: 700;
+                    "
+                    >Recouped Capital Progress</strong
+                  >
+                  <div
+                    style="
+                      height: 12px;
+                      background: #e2e8f0;
+                      border-radius: 99px;
+                      overflow: hidden;
+                      margin: 12px 0 8px;
+                      border: 1px solid #cbd5e1;
+                    "
+                  >
+                    <div
+                      id="deadRecoupedProgress"
+                      style="
+                        width: 58%;
+                        height: 100%;
+                        background: linear-gradient(
+                          90deg,
+                          #10b981 0%,
+                          #059669 100%
+                        );
+                        border-radius: 99px;
+                        transition: width 0.4s ease;
+                      "
+                    ></div>
+                  </div>
+                  <div
+                    style="
+                      display: flex;
+                      justify-content: space-between;
+                      font-size: 12px;
+                      color: #047857;
+                      font-family: monospace;
+                      font-weight: bold;
+                    "
+                  >
+                    <span>Rs. 18,200 Recouped</span>
+                    <span>Target: Rs. 35,000</span>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="profile">
+          <div class="report-grid" style="gap: 24px; width: 100%">
+            <section class="panel">
+              <div
+                class="panel-head"
+                style="
+                  border-bottom: 1.5px solid var(--line);
+                  padding-bottom: 15px;
+                  margin-bottom: 18px;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="color: var(--shop-accent)"
+                    data-i18n="profileShopConfig"
+                  >
+                    SHOP CONFIGURATION
+                  </p>
+                  <h2 data-i18n="profileTitle">
+                    Business Profile &amp; GST Details
+                  </h2>
+                </div>
+                <button
+                  class="primary-button"
+                  id="saveProfileBtn"
+                  type="button"
+                  style="padding: 10px 24px"
+                  data-i18n="saveProfile"
+                >
+                  Save Profile
+                </button>
+              </div>
+              <div class="form-grid">
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileShopName"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="shopName"
+                    >Shop Name</label
+                  >
+                  <input
+                    id="profileShopName"
+                    type="text"
+                    style="width: 100%"
+                    value="SINGAPORE SHOPPEE"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileOwnerName"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="ownerName"
+                    >Owner Full Name</label
+                  >
+                  <input
+                    id="profileOwnerName"
+                    type="text"
+                    style="width: 100%"
+                    value="SURYA"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profilePhone"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="phone"
+                    >WhatsApp / Mobile</label
+                  >
+                  <input
+                    id="profilePhone"
+                    type="text"
+                    style="width: 100%"
+                    value="+91 93424 02904"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileGstin"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="gstin"
+                    >GSTIN Number</label
+                  >
+                  <input
+                    id="profileGstin"
+                    type="text"
+                    style="width: 100%"
+                    value="33ABCDE1234F1Z5"
+                  />
+                </div>
+                <div
+                  style="
+                    grid-column: span 2;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                  "
+                >
+                  <label
+                    for="profileStreet"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="street"
+                    >Shop Address / Street Area</label
+                  >
+                  <input
+                    id="profileStreet"
+                    type="text"
+                    style="width: 100%"
+                    value="14, Ritchie Street, Electronic Plaza"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileCity"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="city"
+                    >City</label
+                  >
+                  <input
+                    id="profileCity"
+                    type="text"
+                    style="width: 100%"
+                    value="Chennai"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileState"
+                    style="
+                      font-size: 12px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="statePin"
+                    >State PIN Code</label
+                  >
+                  <input
+                    id="profileState"
+                    type="text"
+                    style="width: 100%"
+                    value="Tamil Nadu - 600002"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <section
+              class="panel"
+              style="
+                background: var(--paper);
+                border: 1.5px solid var(--line-strong);
+              "
+            >
+              <div class="panel-head" style="margin-bottom: 12px">
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="color: var(--green)"
+                    data-i18n="bankingConfig"
+                  >
+                    BANKING &amp; UPI INTEGRATION
+                  </p>
+                  <h2 data-i18n="bankingTitle">Printed Bills Payment Footer</h2>
+                </div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 14px">
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileUpiId"
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="upiId"
+                    >UPI ID (QR Payment)</label
+                  >
+                  <input
+                    id="profileUpiId"
+                    type="text"
+                    style="width: 100%; background: var(--panel)"
+                    value="singapore@upi"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileBank"
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="bankAccName"
+                    >Bank Account Name</label
+                  >
+                  <input
+                    id="profileBank"
+                    type="text"
+                    style="width: 100%; background: var(--panel)"
+                    value="Singapore Shoppee Retail"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileAccNo"
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="accNo"
+                    >Account Number</label
+                  >
+                  <input
+                    id="profileAccNo"
+                    type="text"
+                    style="width: 100%; background: var(--panel)"
+                    value="919342402904"
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 5px">
+                  <label
+                    for="profileIfsc"
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: var(--muted);
+                      text-transform: uppercase;
+                    "
+                    data-i18n="ifsc"
+                    >IFSC Code</label
+                  >
+                  <input
+                    id="profileIfsc"
+                    type="text"
+                    style="width: 100%; background: var(--panel)"
+                    value="PYTM0123456"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- Dynamic SQL Active Database Panel (Solves 사라지는 데이터 / permanent sync on local lap laptop and Cloud Run container) -->
+            <section
+              class="panel"
+              style="
+                grid-column: span 2;
+                background: linear-gradient(
+                  135deg,
+                  rgba(15, 23, 42, 0.4) 0%,
+                  rgba(99, 102, 241, 0.05) 100%
+                );
+                border: 1.5px solid rgba(99, 102, 241, 0.25);
+                box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+                margin-top: 12px;
+              "
+            >
+              <div
+                class="panel-head"
+                style="
+                  margin-bottom: 12px;
+                  border-bottom: 1px dashed rgba(255, 255, 255, 0.1);
+                  padding-bottom: 12px;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="color: #a5b4fc; font-weight: 850"
+                    data-i18n="dbBridgeTitle"
+                  >
+                    ⚙️ PRIMARY DATABASE BRIDGE
+                  </p>
+                  <h2
+                    style="font-size: 15px; color: #fff; margin-top: 2px"
+                    data-i18n="dbSyncTitle"
+                  >
+                    PostgreSQL Database Synchronizer &amp; Cloud Storage
+                  </h2>
+                </div>
+                <canvas
+                  id="dbConnectionSparkle"
+                  width="40"
+                  height="20"
+                  style="opacity: 0.8"
+                ></canvas>
+              </div>
+              <p
+                style="
+                  font-size: 12px;
+                  color: #94a3b8;
+                  margin-bottom: 16px;
+                  line-height: 1.5;
+                "
+              >
+                WeBills Pro operates locally on your laptop, but local data
+                disappears when the Cloud container updates or restarts.
+                Connecting a live **PostgreSQL Primary Database** (e.g. from
+                Supabase, Neon, AWS or other Cloud SQL DBs) stores 100% of your
+                products, stock entries, and invoices permanently.
+              </p>
+              <div style="display: flex; flex-direction: column; gap: 14px">
+                <div style="display: flex; flex-direction: column; gap: 6px">
+                  <label
+                    for="dbConnectUrl"
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #94a3b8;
+                      text-transform: uppercase;
+                      letter-spacing: 0.5px;
+                      display: flex;
+                      justify-content: space-between;
+                    "
+                  >
+                    <span>PostgreSQL Connection URI (DATABASE_URL)</span>
+                    <span
+                      id="dbBridgeIndicator"
+                      style="color: #60a5fa; font-family: monospace"
+                      >status: active</span
+                    >
+                  </label>
+                  <input
+                    id="dbConnectUrl"
+                    type="password"
+                    placeholder="postgresql://postgres:password@db-url:5432/postgres?sslmode=require"
+                    style="
+                      width: 100%;
+                      border-radius: 6px;
+                      border: 1px solid rgba(255, 255, 255, 0.15);
+                      padding: 10px 14px;
+                      background: rgba(15, 23, 42, 0.8);
+                      color: #fff;
+                      font-family: &quot;Fira Code&quot;, monospace;
+                      font-size: 11.5px;
+                    "
+                  />
+                  <p style="font-size: 10px; color: #64748b; margin: 4px 0 0">
+                    Note: Database schemas and data seeds will deploy
+                    automatically when clicking "Connect &amp; Test".
+                  </p>
+                </div>
+                <div
+                  style="
+                    display: flex;
+                    gap: 12px;
+                    align-items: center;
+                    flex-wrap: wrap;
+                  "
+                >
+                  <button
+                    class="primary-button"
+                    id="btnTestDb"
+                    type="button"
+                    style="
+                      padding: 10px 18px;
+                      font-size: 11.5px;
+                      font-weight: 700;
+                      background: var(--shop-accent, #4f46e5);
+                      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+                    "
+                    data-i18n="dbConnectBtn"
+                  >
+                    🔄 Connect &amp; Bind SQL DB
+                  </button>
+                  <button
+                    class="ghost-button"
+                    id="btnDisconnectDb"
+                    type="button"
+                    style="
+                      padding: 10px 18px;
+                      font-size: 11.5px;
+                      font-weight: 700;
+                      border-color: rgba(239, 68, 68, 0.4);
+                      color: #ef4444;
+                    "
+                    data-i18n="dbDisconnectBtn"
+                  >
+                    Disconnect &amp; Use Local Lap File
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="reports">
+          <div class="report-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow" data-i18n="reportsTitle1">Owner cockpit</p>
+                  <h2 data-i18n="reportsSub1">
+                    Live P&amp;L, loss autopsy, tax and demand
+                  </h2>
+                </div>
+              </div>
+              <div class="pnl-grid">
+                <article>
+                  <span data-i18n="advisorRevenue">Revenue</span
+                  ><strong id="reportRevenue">Rs.0</strong>
+                </article>
+                <article>
+                  <span>COGS</span><strong id="reportCogs">Rs.0</strong>
+                </article>
+                <article>
+                  <span>Net profit</span
+                  ><strong id="reportProfit">Rs.0</strong>
+                </article>
+                <article>
+                  <span>Health score</span
+                  ><strong id="healthScore">--/100</strong>
+                </article>
+              </div>
+              <div class="why-box" id="whyBox">
+                <strong>Analytics Engine Active</strong>
+                <p>
+                  Generate sales and record purchases to populate daily reports and why-analysis automatically.
+                </p>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow" data-i18n="reportsTitle2">
+                    Action reports
+                  </p>
+                  <h2 data-i18n="reportsSub2">Feature outputs</h2>
+                </div>
+              </div>
+              <div class="insight-list" id="reportActions"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view" id="cancel">
+          <div class="report-grid" style="gap: 24px; width: 100%">
+            <section
+              class="panel"
+              style="
+                box-shadow:
+                  0 10px 30px rgba(0, 0, 0, 0.45),
+                  inset 0 1px 0px rgba(255, 255, 255, 0.12),
+                  inset 0 -4px 0px rgba(0, 0, 0, 0.35);
+              "
+            >
+              <div
+                class="panel-head"
+                style="
+                  border-bottom: 1.5px solid rgba(255, 255, 255, 0.08);
+                  padding-bottom: 12px;
+                  margin-bottom: 16px;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="color: #60a5fa; font-weight: 850"
+                    data-i18n="cancelTitle1"
+                  >
+                    📋 ACTIVE BILL ARCHIVE
+                  </p>
+                  <h2
+                    style="font-size: 16px; color: #fff; margin-top: 2px"
+                    data-i18n="cancelSub1"
+                  >
+                    Search &amp; Reprint Saved Invoices
+                  </h2>
+                </div>
+                <div
+                  style="
+                    font-size: 10px;
+                    font-family: monospace;
+                    color: #34d399;
+                    background: rgba(52, 211, 153, 0.15);
+                    padding: 4px 8px;
+                    border-radius: 4px;
+                    border: 1px solid rgba(52, 211, 153, 0.25);
+                  "
+                >
+                  SYNCING
+                </div>
+              </div>
+
+              <!-- Filter tags & Search console -->
+              <div
+                style="
+                  display: flex;
+                  gap: 12px;
+                  margin-bottom: 20px;
+                  flex-wrap: wrap;
+                  align-items: center;
+                "
+              >
+                <input
+                  id="billHistorySearch"
+                  type="text"
+                  placeholder="🔍 Search by Invoice No, Customer Name or Phone..."
+                  style="
+                    flex-grow: 1;
+                    padding: 10px 14px;
+                    background: rgba(15, 23, 42, 0.85);
+                    border: 1px solid rgba(255, 255, 255, 0.15);
+                    border-radius: 6px;
+                    color: #fff;
+                    font-size: 12px;
+                    font-family: sans-serif;
+                    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+                  "
+                />
+                <div
+                  style="
+                    display: flex;
+                    gap: 6px;
+                    flex-shrink: 0;
+                    align-items: center;
+                    flex-wrap: wrap;
+                  "
+                >
+                  <button
+                    class="ghost-button active"
+                    id="btnFilterAllBills"
+                    type="button"
+                    style="
+                      padding: 0 12px;
+                      font-size: 11px;
+                      height: 34px;
+                      min-height: 34px;
+                      line-height: 34px;
+                    "
+                  >
+                    All
+                  </button>
+                  <button
+                    class="ghost-button"
+                    id="btnFilterPaidBills"
+                    type="button"
+                    style="
+                      padding: 0 12px;
+                      font-size: 11px;
+                      height: 34px;
+                      min-height: 34px;
+                      line-height: 34px;
+                      color: #10b981;
+                      border-color: rgba(16, 185, 129, 0.3);
+                    "
+                  >
+                    Paid
+                  </button>
+                  <button
+                    class="ghost-button"
+                    id="btnFilterCancelledBills"
+                    type="button"
+                    style="
+                      padding: 0 12px;
+                      font-size: 11px;
+                      height: 34px;
+                      min-height: 34px;
+                      line-height: 34px;
+                      color: #ef4444;
+                      border-color: rgba(239, 68, 68, 0.3);
+                    "
+                  >
+                    Returned
+                  </button>
+                  <button
+                    class="primary-button"
+                    id="btnOpenDailyClosing"
+                    type="button"
+                    style="
+                      background: linear-gradient(
+                        135deg,
+                        #10b981 0%,
+                        #059669 100%
+                      ) !important;
+                      color: #fff;
+                      border: none;
+                      border-radius: 6px;
+                      height: 34px;
+                      padding: 0 14px;
+                      font-weight: 800;
+                      font-size: 11.5px;
+                      box-shadow: 0 4px 10px rgba(16, 185, 129, 0.25);
+                      display: flex;
+                      align-items: center;
+                      gap: 4px;
+                      cursor: pointer;
+                    "
+                  >
+                    <span>✅</span> Daily Closing Bill
+                  </button>
+                </div>
+              </div>
+
+              <div
+                class="line-table-wrap"
+                style="
+                  max-height: 480px;
+                  overflow-y: auto;
+                  border: 1.5px solid rgba(255, 255, 255, 0.08);
+                  border-radius: 8px;
+                "
+              >
+                <table
+                  class="line-table"
+                  style="width: 100%; border-collapse: collapse"
+                >
+                  <thead>
+                    <tr
+                      style="
+                        background: rgba(15, 23, 42, 0.8);
+                        border-bottom: 2.5px solid rgba(0, 0, 0, 0.3);
+                        font-weight: 800;
+                        font-size: 11px;
+                        text-transform: uppercase;
+                        color: #94a3b8;
+                      "
+                    >
+                      <th style="padding: 10px 8px; text-align: left">
+                        Invoice No
+                      </th>
+                      <th style="padding: 10px 8px; text-align: left">
+                        Created At
+                      </th>
+                      <th
+                        style="padding: 10px 8px; text-align: left"
+                        data-i18n="customer"
+                      >
+                        Customer
+                      </th>
+                      <th style="padding: 10px 8px; text-align: center">
+                        Items
+                      </th>
+                      <th style="padding: 10px 8px; text-align: right">
+                        Grand Total
+                      </th>
+                      <th style="padding: 10px 8px; text-align: center">
+                        Status
+                      </th>
+                      <th style="padding: 10px 8px; text-align: center">
+                        Quick Action
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody id="invoiceHistory">
+                    <!-- Loaded dynamically via renderInvoiceHistory in app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section
+              class="panel"
+              style="
+                box-shadow:
+                  0 10px 30px rgba(0, 0, 0, 0.45),
+                  inset 0 1px 0px rgba(255, 255, 255, 0.12),
+                  inset 0 -4px 0px rgba(0, 0, 0, 0.35);
+              "
+            >
+              <div
+                class="panel-head"
+                style="
+                  border-bottom: 1.5px solid rgba(255, 255, 255, 0.08);
+                  padding-bottom: 12px;
+                  margin-bottom: 16px;
+                "
+              >
+                <div>
+                  <p
+                    class="eyebrow"
+                    style="color: #ef4444; font-weight: 850"
+                    data-i18n="cancelTitle2"
+                  >
+                    🔄 EXCHANGES &amp; RETURNS DECK
+                  </p>
+                  <h2
+                    style="font-size: 16px; color: #fff; margin-top: 2px"
+                    data-i18n="cancelSub2"
+                  >
+                    Cancel Bill &amp; Return Stock
+                  </h2>
+                </div>
+                <span
+                  class="status-pill"
+                  id="cancelStatus"
+                  style="
+                    font-weight: 800;
+                    background: rgba(239, 68, 68, 0.2);
+                    color: #f87171;
+                  "
+                  >Ready</span
+                >
+              </div>
+              <p
+                style="
+                  font-size: 12px;
+                  color: #94a3b8;
+                  line-height: 1.5;
+                  margin-bottom: 15px;
+                "
+              >
+                To return a customer bill and restore items back into your
+                inventory count automatically, choose any invoice from the
+                database history table or type it directly below.
+              </p>
+
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                  margin-bottom: 12px;
+                "
+              >
+                <label
+                  for="cancelInvoiceNo"
+                  style="
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: #94a3b8;
+                    text-transform: uppercase;
+                  "
+                  >Invoice Number</label
+                >
+                <input
+                  id="cancelInvoiceNo"
+                  placeholder="Example: INV-1001"
+                  type="text"
+                  style="
+                    width: 100%;
+                    border-radius: 6px;
+                    border: 1px solid rgba(255, 255, 255, 0.15);
+                    padding: 10px 14px;
+                    background: rgba(15, 23, 42, 0.85);
+                    color: #fff;
+                    font-family: monospace;
+                    font-size: 12px;
+                    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+                  "
+                />
+              </div>
+
+              <div
+                style="
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                  margin-bottom: 18px;
+                "
+              >
+                <label
+                  for="cancelReason"
+                  style="
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: #94a3b8;
+                    text-transform: uppercase;
+                  "
+                  >Cancellation Reason</label
+                >
+                <textarea
+                  id="cancelReason"
+                  style="
+                    width: 100%;
+                    height: 75px;
+                    border-radius: 6px;
+                    border: 1px solid rgba(255, 255, 255, 0.15);
+                    padding: 10px 14px;
+                    background: rgba(15, 23, 42, 0.85);
+                    color: #fff;
+                    font-size: 11.5px;
+                    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+                  "
+                >
+Customer requested cancellation/return</textarea
+                >
+              </div>
+
+              <button
+                class="primary-button"
+                id="cancelInvoice"
+                type="button"
+                style="
+                  width: 100%;
+                  background: linear-gradient(
+                    135deg,
+                    #ef4444 0%,
+                    #dc2626 100%
+                  ) !important;
+                  border-color: rgba(239, 68, 68, 0.4) !important;
+                  box-shadow:
+                    0 4px 0 #7f1d1d,
+                    0 8px 16px rgba(0, 0, 0, 0.3) !important;
+                "
+                data-i18n="cancelSub2"
+              >
+                Cancel Bill &amp; Return Stock
+              </button>
+
+              <div
+                class="scan-results cancel-result"
+                id="cancelResult"
+                style="margin-top: 15px"
+              ></div>
+            </section>
+          </div>
+        </section>
+
+        <section
+          class="view"
+          id="advisor"
+          style="background: #f0fdf4; padding: 24px; width: 100%"
+        >
+          <!-- Top bar highlighting green white theme upgrade -->
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 20px;
+              flex-wrap: wrap;
+              gap: 12px;
+            "
+          >
+            <div>
+              <div style="display: flex; align-items: center; gap: 8px">
+                <p
+                  style="
+                    font-size: 11px;
+                    font-weight: 900;
+                    color: #047857;
+                    text-transform: uppercase;
+                    margin: 0;
+                    letter-spacing: 1px;
+                  "
+                  data-i18n="advisorTopBadge"
+                >
+                  GREEN WHITE POS UPGRADE
+                </p>
+                <span
+                  id="advisorSource"
+                  style="
+                    font-size: 9px;
+                    font-weight: 700;
+                    color: #ffffff;
+                    background: #10b981;
+                    padding: 2px 6px;
+                    border-radius: 4px;
+                    text-transform: uppercase;
+                    letter-spacing: 0.5px;
+                  "
+                  data-i18n="advisorSource"
+                  >Laptop AI (Offline)</span
+                >
+              </div>
+              <h1
+                style="
+                  font-size: 30px;
+                  font-weight: 900;
+                  color: #0f172a;
+                  margin: 2px 0 0;
+                  font-family: &quot;Plus Jakarta Sans&quot;, sans-serif;
+                  letter-spacing: -0.5px;
+                "
+                data-i18n="advisorHeader"
+              >
+                Owner Advice
+              </h1>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: center">
+              <input
+                id="advisorSearch"
+                type="text"
+                placeholder="Product, barcode, bill no"
+                style="
+                  background: #ffffff;
+                  border: 1.5px solid #10b981;
+                  border-radius: 8px;
+                  padding: 10px 14px;
+                  color: #1e293b;
+                  font-size: 13.5px;
+                  width: 260px;
+                "
+                data-i18n="advisorSearchPlaceholder"
+              />
+              <button
+                class="primary-button"
+                id="btnResetAdvisorSearch"
+                type="button"
+                style="
+                  background: #ffffff !important;
+                  border: 1.5px solid #cbd5e1 !important;
+                  color: #334155 !important;
+                  height: 42px;
+                  padding: 0 18px;
+                  font-weight: 700;
+                  border-radius: 8px;
+                  cursor: pointer;
+                "
+                data-i18n="advisorReset"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+
+          <!-- Top Quick KPI row of Reference Image 1 -->
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: 18px;
+              margin-bottom: 24px;
+            "
+          >
+            <div
+              style="
+                background: #ffffff;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+              "
+            >
+              <p
+                style="
+                  font-size: 11.5px;
+                  font-weight: 700;
+                  color: #64748b;
+                  text-transform: uppercase;
+                  margin: 0;
+                "
+                data-i18n="advisorTotalSales"
+              >
+                Total sales
+              </p>
+              <strong
+                id="advTotalSales"
+                style="
+                  font-size: 26px;
+                  font-weight: 900;
+                  color: #0f172a;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >Rs 11,553</strong
+              >
+            </div>
+            <div
+              style="
+                background: #ffffff;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+              "
+            >
+              <p
+                style="
+                  font-size: 11.5px;
+                  font-weight: 700;
+                  color: #64748b;
+                  text-transform: uppercase;
+                  margin: 0;
+                "
+                data-i18n="advisorRevenue"
+              >
+                Revenue
+              </p>
+              <strong
+                id="advRevenue"
+                style="
+                  font-size: 26px;
+                  font-weight: 900;
+                  color: #0f172a;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >Rs 9,791</strong
+              >
+            </div>
+            <div
+              style="
+                background: #ffffff;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+              "
+            >
+              <p
+                style="
+                  font-size: 11.5px;
+                  font-weight: 700;
+                  color: #64748b;
+                  text-transform: uppercase;
+                  margin: 0;
+                "
+                data-i18n="advisorBills"
+              >
+                Bills
+              </p>
+              <strong
+                id="advBills"
+                style="
+                  font-size: 26px;
+                  font-weight: 900;
+                  color: #0f172a;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >3</strong
+              >
+            </div>
+            <div
+              style="
+                background: #ffffff;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 14px;
+                padding: 18px;
+                box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.01);
+              "
+            >
+              <p
+                style="
+                  font-size: 11.5px;
+                  font-weight: 700;
+                  color: #64748b;
+                  text-transform: uppercase;
+                  margin: 0;
+                "
+                data-i18n="advisorProfit"
+              >
+                Profit
+              </p>
+              <strong
+                id="advProfit"
+                style="
+                  font-size: 26px;
+                  font-weight: 900;
+                  color: #059669;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >Rs 3,576</strong
+              >
+            </div>
+          </div>
+
+          <!-- Main Interactive Box -->
+          <div
+            style="
+              background: #ffffff;
+              border: 2px solid #e2e8f0;
+              border-radius: 20px;
+              padding: 26px;
+              box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.02);
+              margin-bottom: 24px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                margin-bottom: 22px;
+                flex-wrap: wrap;
+                gap: 12px;
+                border-bottom: 1.5px solid #f1f5f9;
+                padding-bottom: 16px;
+              "
+            >
+              <div>
+                <p
+                  style="
+                    font-size: 10px;
+                    font-weight: 900;
+                    color: #10b981;
+                    text-transform: uppercase;
+                    margin: 0;
+                    letter-spacing: 1px;
+                  "
+                >
+                  INTERACTIVE OWNER ADVICE
+                </p>
+                <h2
+                  style="
+                    font-size: 22px;
+                    font-weight: 800;
+                    color: #0f172a;
+                    margin: 2px 0 0;
+                  "
+                >
+                  Sales and stock intelligence
+                </h2>
+              </div>
+
+              <!-- 7d / 14d / 30d Toggle (Reference Image 1) -->
+              <div
+                style="
+                  display: flex;
+                  gap: 6px;
+                  background: #e2e8f0;
+                  padding: 4px;
+                  border-radius: 10px;
+                "
+              >
+                <button
+                  class="adv-time-btn active"
+                  data-days="7"
+                  type="button"
+                  style="
+                    padding: 8px 16px;
+                    font-size: 12.5px;
+                    font-weight: 800;
+                    border-radius: 8px;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.2s;
+                    background: #10b981;
+                    color: white;
+                  "
+                >
+                  7 days
+                </button>
+                <button
+                  class="adv-time-btn"
+                  data-days="14"
+                  type="button"
+                  style="
+                    padding: 8px 16px;
+                    font-size: 12.5px;
+                    font-weight: 800;
+                    border-radius: 8px;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.2s;
+                    background: transparent;
+                    color: #334155;
+                  "
+                >
+                  14 days
+                </button>
+                <button
+                  class="adv-time-btn"
+                  data-days="30"
+                  type="button"
+                  style="
+                    padding: 8px 16px;
+                    font-size: 12.5px;
+                    font-weight: 800;
+                    border-radius: 8px;
+                    border: none;
+                    cursor: pointer;
+                    transition: all 0.2s;
+                    background: transparent;
+                    color: #334155;
+                  "
+                >
+                  30 days
+                </button>
+              </div>
+            </div>
+
+            <!-- Charts Double Section row -->
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+                gap: 24px;
+                margin-bottom: 26px;
+              "
+            >
+              <!-- Revenue Graph -->
+              <div
+                style="
+                  background: #ffffff;
+                  border: 1.5px solid #f1f5f9;
+                  border-radius: 16px;
+                  padding: 20px;
+                  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: start;
+                    margin-bottom: 14px;
+                  "
+                >
+                  <div>
+                    <span
+                      style="
+                        font-size: 9.5px;
+                        font-weight: 900;
+                        color: #047857;
+                        text-transform: uppercase;
+                      "
+                      >REVENUE GRAPH</span
+                    >
+                    <h3
+                      style="
+                        font-size: 15px;
+                        font-weight: 800;
+                        margin: 1px 0 0;
+                        color: #0f172a;
+                      "
+                    >
+                      Daily movement
+                    </h3>
+                  </div>
+                  <strong
+                    id="advGraphRevenueTotal"
+                    style="
+                      font-size: 17px;
+                      font-weight: 900;
+                      color: #0f172a;
+                      font-family: monospace;
+                    "
+                    >Rs 32,714</strong
+                  >
+                </div>
+                <!-- Interactive SVG for actual drawing -->
+                <div
+                  id="advLineGraphContainer"
+                  style="
+                    height: 190px;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    position: relative;
+                  "
+                >
+                  <!-- Dynamically populated via app.js -->
+                </div>
+              </div>
+
+              <!-- Bar Chart -->
+              <div
+                style="
+                  background: #ffffff;
+                  border: 1.5px solid #f1f5f9;
+                  border-radius: 16px;
+                  padding: 20px;
+                  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: start;
+                    margin-bottom: 14px;
+                  "
+                >
+                  <div>
+                    <span
+                      style="
+                        font-size: 9.5px;
+                        font-weight: 900;
+                        color: #047857;
+                        text-transform: uppercase;
+                      "
+                      >BAR CHART</span
+                    >
+                    <h3
+                      style="
+                        font-size: 15px;
+                        font-weight: 800;
+                        margin: 1px 0 0;
+                        color: #0f172a;
+                      "
+                    >
+                      Category performance
+                    </h3>
+                  </div>
+                  <span
+                    id="advBarActiveCat"
+                    style="
+                      font-size: 11px;
+                      font-weight: 800;
+                      color: #047857;
+                      text-transform: uppercase;
+                      background: #e6f4ea;
+                      padding: 4px 10px;
+                      border-radius: 6px;
+                      border: 1px solid #ceead6;
+                    "
+                    >Components</span
+                  >
+                </div>
+                <!-- Interactive Vertical Bar Chart SVG -->
+                <div
+                  id="advBarChartContainer"
+                  style="
+                    height: 190px;
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    position: relative;
+                  "
+                >
+                  <!-- Dynamically populated via app.js -->
+                </div>
+              </div>
+            </div>
+
+            <!-- Focus Sub Toggles Underneath Charts -->
+            <div
+              style="
+                display: flex;
+                gap: 10px;
+                margin-bottom: 22px;
+                flex-wrap: wrap;
+                border-bottom: 1.5px solid #f1f5f9;
+                padding-bottom: 16px;
+              "
+            >
+              <button
+                class="adv-focus-btn active"
+                data-focus="sales"
+                type="button"
+                style="
+                  padding: 10px 20px;
+                  font-size: 13px;
+                  font-weight: 800;
+                  border-radius: 10px;
+                  border: none;
+                  cursor: pointer;
+                  transition: all 0.2s;
+                  background: #047857;
+                  color: white;
+                "
+              >
+                Sales focus
+              </button>
+              <button
+                class="adv-focus-btn"
+                data-focus="stock"
+                type="button"
+                style="
+                  padding: 10px 20px;
+                  font-size: 13px;
+                  font-weight: 800;
+                  border-radius: 10px;
+                  border: 1px solid #cbd5e1;
+                  background: #ffffff;
+                  color: #334155;
+                  cursor: pointer;
+                  transition: all 0.2s;
+                "
+              >
+                Stock focus
+              </button>
+              <button
+                class="adv-focus-btn"
+                data-focus="profit"
+                type="button"
+                style="
+                  padding: 10px 20px;
+                  font-size: 13px;
+                  font-weight: 800;
+                  border-radius: 10px;
+                  border: 1px solid #cbd5e1;
+                  background: #ffffff;
+                  color: #334155;
+                  cursor: pointer;
+                  transition: all 0.2s;
+                "
+              >
+                Profit focus
+              </button>
+              <button
+                class="adv-focus-btn"
+                data-focus="plan"
+                type="button"
+                style="
+                  padding: 10px 20px;
+                  font-size: 13px;
+                  font-weight: 800;
+                  border-radius: 10px;
+                  border: 1px solid #cbd5e1;
+                  background: #ffffff;
+                  color: #334155;
+                  cursor: pointer;
+                  transition: all 0.2s;
+                "
+              >
+                Next day plan
+              </button>
+            </div>
+
+            <!-- 4 Grid Content Cards displaying key interactive recommendations based on focus -->
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+                gap: 18px;
+              "
+            >
+              <div
+                style="
+                  background: #f8fafc;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 14px;
+                  padding: 18px;
+                  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <p
+                  style="
+                    font-size: 10px;
+                    font-weight: 800;
+                    color: #64748b;
+                    text-transform: uppercase;
+                    margin: 0 0 6px;
+                    letter-spacing: 0.5px;
+                  "
+                >
+                  Sales
+                </p>
+                <h4
+                  id="advFocusSalesTitle"
+                  style="
+                    font-size: 15.5px;
+                    font-weight: 800;
+                    color: #047857;
+                    margin: 0 0 8px;
+                  "
+                >
+                  Counter pitch
+                </h4>
+                <p
+                  id="advFocusSalesDesc"
+                  style="
+                    font-size: 13px;
+                    color: #475569;
+                    margin: 0;
+                    line-height: 1.6;
+                  "
+                >
+                  Bundle DDR5 memory with board sales today to unlock additional
+                  margin.
+                </p>
+              </div>
+              <div
+                style="
+                  background: #f8fafc;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 14px;
+                  padding: 18px;
+                  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <p
+                  style="
+                    font-size: 10px;
+                    font-weight: 800;
+                    color: #64748b;
+                    text-transform: uppercase;
+                    margin: 0 0 6px;
+                    letter-spacing: 0.5px;
+                  "
+                  data-i18n="advisorRevenue"
+                >
+                  Revenue
+                </p>
+                <h4
+                  id="advFocusRevTitle"
+                  style="
+                    font-size: 15.5px;
+                    font-weight: 800;
+                    color: #047857;
+                    margin: 0 0 8px;
+                  "
+                >
+                  Average bill
+                </h4>
+                <p
+                  id="advFocusRevDesc"
+                  style="
+                    font-size: 13px;
+                    color: #475569;
+                    margin: 0;
+                    line-height: 1.6;
+                  "
+                >
+                  Offer combo items to Walk-in customers to push the average
+                  cart ticket higher.
+                </p>
+              </div>
+              <div
+                style="
+                  background: #f8fafc;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 14px;
+                  padding: 18px;
+                  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <p
+                  style="
+                    font-size: 10px;
+                    font-weight: 800;
+                    color: #64748b;
+                    text-transform: uppercase;
+                    margin: 0 0 6px;
+                    letter-spacing: 0.5px;
+                  "
+                  data-i18n="customer"
+                >
+                  Customer
+                </p>
+                <h4
+                  id="advFocusCustTitle"
+                  style="
+                    font-size: 15.5px;
+                    font-weight: 800;
+                    color: #047857;
+                    margin: 0 0 8px;
+                  "
+                >
+                  Follow-up
+                </h4>
+                <p
+                  id="advFocusCustDesc"
+                  style="
+                    font-size: 13px;
+                    color: #475569;
+                    margin: 0;
+                    line-height: 1.6;
+                  "
+                >
+                  Auto send credit reminders via WhatsApp to return pending
+                  capital balances securely.
+                </p>
+              </div>
+              <div
+                style="
+                  background: #f8fafc;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 14px;
+                  padding: 18px;
+                  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.01);
+                "
+              >
+                <p
+                  style="
+                    font-size: 10px;
+                    font-weight: 800;
+                    color: #64748b;
+                    text-transform: uppercase;
+                    margin: 0 0 6px;
+                    letter-spacing: 0.5px;
+                  "
+                >
+                  Timing
+                </p>
+                <h4
+                  id="advFocusTimeTitle"
+                  style="
+                    font-size: 15.5px;
+                    font-weight: 800;
+                    color: #047857;
+                    margin: 0 0 8px;
+                  "
+                >
+                  Peak timing
+                </h4>
+                <p
+                  id="advFocusTimeDesc"
+                  style="
+                    font-size: 13px;
+                    color: #475569;
+                    margin: 0;
+                    line-height: 1.6;
+                  "
+                >
+                  Promote best-selling bundles and fast-moving products between 4 PM and 7 PM to leverage
+                  peak customer count.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Extra Laptop AI controls -->
+          <div
+            style="
+              background: #ffffff;
+              border: 1.5px solid #e2e8f0;
+              border-radius: 14px;
+              padding: 18px;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              flex-wrap: wrap;
+              gap: 12px;
+              box-shadow: 0 2px 10px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              style="
+                margin: 0;
+                font-size: 12.5px;
+                color: #64748b;
+                line-height: 1.5;
+              "
+            >
+              WeBills Laptop AI models execute local heuristic scans
+              automatically to calculate real-time insights.
+            </p>
+            <button
+              class="primary-button"
+              id="runAdvisor"
+              type="button"
+              style="
+                background: #10b981 !important;
+                height: 40px;
+                padding: 0 22px;
+                font-weight: 800;
+                border-radius: 8px;
+              "
+            >
+              🔄 Re-Calculate Heuristics
+            </button>
+          </div>
+        </section>
+
+        <section class="view" id="integrations">
+          <div class="assets-grid">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow" data-i18n="integTitle1">
+                    Connected actions
+                  </p>
+                  <h2 data-i18n="integSub1">
+                    WhatsApp, AI scan, voice, GST and database status
+                  </h2>
+                </div>
+              </div>
+              <div class="integration-grid">
+                <article>
+                  <strong>WhatsApp bill</strong
+                  ><span
+                    >SURYA 9342402904 and HARDISH 9360929997 are ready in
+                    checkout.</span
+                  >
+                </article>
+                <article>
+                  <strong>Voice invoice</strong
+                  ><span
+                    >Browser microphone opens live where speech recognition is
+                    supported.</span
+                  >
+                </article>
+                <article>
+                  <strong>Photo scan</strong
+                  ><span
+                    >Uploaded images/PDFs become POS lines or inventory purchase
+                    entries.</span
+                  >
+                </article>
+                <article>
+                  <strong data-i18n="gstPocket">GST pocket</strong
+                  ><span
+                    >One-tap paid receipt is generated and stored in the laptop
+                    database.</span
+                  >
+                </article>
+                <article>
+                  <strong>Laptop database</strong
+                  ><span
+                    >Invoices, purchase scans, cancellations and stock updates
+                    persist on this computer.</span
+                  >
+                </article>
+              </div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <p class="eyebrow" data-i18n="integTitle2">
+                    ShopOS feature engine
+                  </p>
+                  <h2 data-i18n="integSub2">
+                    All 15 live modules are available from Live Features
+                  </h2>
+                </div>
+              </div>
+              <div class="blueprint-list" id="blueprintList"></div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="receipt-modal" id="receiptModal" aria-hidden="true">
+      <div class="receipt-shell" role="dialog" aria-label="Bill print preview">
+        <div class="modal-actions">
+          <button class="ghost-button" id="closeReceipt" type="button">
+            Close
+          </button>
+          <button class="ghost-button" id="modalImage" type="button">
+            Bill image
+          </button>
+          <button class="whatsapp-button" id="modalWhatsApp" type="button">
+            WhatsApp
+          </button>
+          <button class="primary-button" id="modalPrint" type="button">
+            Print now
+          </button>
+        </div>
+        <div class="receipt" id="receiptContent"></div>
+      </div>
+    </div>
+
+    <!-- Product WeBills Grand Item Master Modal -->
+    <div
+      class="receipt-modal"
+      id="stockEditModal"
+      aria-hidden="true"
+      style="
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+        padding: 20px;
+      "
+    >
+      <div
+        class="receipt-shell"
+        style="
+          max-width: 960px;
+          width: 100%;
+          padding: 28px;
+          background: #ffffff;
+          border-radius: 16px;
+          border: 3px solid #10b981;
+          color: #1e293b;
+          box-shadow: 0 25px 50px -12px rgba(6, 78, 59, 0.45);
+          overflow-y: auto;
+          max-height: 95vh;
+          font-family: &quot;Plus Jakarta Sans&quot;, sans-serif;
+        "
+      >
+        <!-- Header row mimicking reference Image 3 "ITEM MASTER" -->
+        <div
+          style="
+            background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+            padding: 16px 20px;
+            margin: -28px -28px 24px -28px;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div style="display: flex; align-items: center; gap: 8px">
+            <span style="font-size: 20px">📗</span>
+            <h2
+              id="itemMasterTitle"
+              style="
+                margin: 0;
+                color: #ffffff;
+                font-size: 20px;
+                font-weight: 800;
+                letter-spacing: 0.5px;
+                text-transform: uppercase;
+              "
+            >
+              WeBills - GRAND ITEM MASTER
+            </h2>
+          </div>
+          <button
+            class="ghost-button"
+            id="closeStockEditModal"
+            type="button"
+            style="
+              color: #ffffff;
+              border-color: rgba(255, 255, 255, 0.4);
+              background: rgba(0, 0, 0, 0.15);
+              padding: 4px 12px;
+              font-weight: 800;
+              font-size: 18px;
+              border-radius: 6px;
+              cursor: pointer;
+            "
+          >
+            ✕ Close
+          </button>
+        </div>
+
+        <form
+          id="stockEditForm"
+          style="display: flex; flex-direction: column; gap: 20px"
+        >
+          <input type="hidden" id="editProductId" />
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: 24px;
+            "
+          >
+            <!-- COLUMN 1: Department Selection & Core Identity -->
+            <div
+              style="
+                background: #f8fafc;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 12px;
+                padding: 18px;
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+              "
+            >
+              <div
+                style="
+                  border-bottom: 2px solid #10b981;
+                  padding-bottom: 4px;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                "
+              >
+                <strong
+                  style="
+                    color: #047857;
+                    font-size: 12.5px;
+                    text-transform: uppercase;
+                    letter-spacing: 0.5px;
+                  "
+                  >📂 Department Selection &amp; Identity</strong
+                >
+                <span
+                  class="status-pill mini"
+                  style="
+                    background: #e6f4ea;
+                    color: #137333;
+                    font-weight: 700;
+                    border: 1px solid #ceead6;
+                    font-size: 9px;
+                  "
+                  >ACTIVE BRIDGE</span
+                >
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <label
+                  style="
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: #475569;
+                    text-transform: uppercase;
+                  "
+                  >Product Name *</label
+                >
+                <input
+                  id="editProductName"
+                  type="text"
+                  required=""
+                  placeholder="Enter product name (e.g. Whole Milk, Wireless Mouse)"
+                  style="
+                    width: 100%;
+                    border: 1.5px solid #cbd5e1;
+                    padding: 10px;
+                    border-radius: 6px;
+                    background: #ffffff;
+                    color: #0f172a;
+                    font-size: 13px;
+                  "
+                />
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Barcode *</label
+                  >
+                  <input
+                    id="editProductBarcode"
+                    type="text"
+                    required=""
+                    placeholder="Enter barcode (e.g. 89010112)"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Serial/Batch *</label
+                  >
+                  <input
+                    id="editProductBatch"
+                    type="text"
+                    required=""
+                    placeholder="Enter batch/serial code"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Brand (OEM)</label
+                  >
+                  <input
+                    id="editProductBrand"
+                    type="text"
+                    placeholder="e.g. Nestle, Logitech"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                    "
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Item Category</label
+                  >
+                  <input
+                    id="editProductCategory"
+                    type="text"
+                    placeholder="e.g. Groceries, Electronics"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                    "
+                  />
+                </div>
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Color / Style</label
+                  >
+                  <input
+                    id="editProductStyle"
+                    type="text"
+                    placeholder="Black Sapphire"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                    "
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >UOM / Unit Size</label
+                  >
+                  <select
+                    id="editProductUOM"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      cursor: pointer;
+                    "
+                  >
+                    <option value="PCS">PCS (Pieces)</option>
+                    <option value="BOX">BOX (Multipack)</option>
+                    <option value="SET">SET (Combo Bundle)</option>
+                    <option value="MTR">MTR (Meters)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <!-- COLUMN 2: Quantity, Price & Image Details -->
+            <div
+              style="
+                background: #f8fafc;
+                border: 1.5px solid #e2e8f0;
+                border-radius: 12px;
+                padding: 18px;
+                display: flex;
+                flex-direction: column;
+                gap: 14px;
+              "
+            >
+              <div
+                style="
+                  border-bottom: 2px solid #10b981;
+                  padding-bottom: 4px;
+                  display: flex;
+                  justify-content: space-between;
+                  align-items: center;
+                "
+              >
+                <strong
+                  style="
+                    color: #047857;
+                    font-size: 12.5px;
+                    text-transform: uppercase;
+                    letter-spacing: 0.5px;
+                  "
+                  >💰 Quantity, Price &amp; GST</strong
+                >
+                <span
+                  class="status-pill mini"
+                  style="
+                    background: #fef7e0;
+                    color: #b06000;
+                    font-weight: 700;
+                    border: 1px solid #feebc8;
+                    font-size: 9px;
+                  "
+                  >TAX BILLING ready</span
+                >
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Opening Stock Qty *</label
+                  >
+                  <input
+                    id="editProductStock"
+                    type="number"
+                    required=""
+                    placeholder="50"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >GST Rate (%) *</label
+                  >
+                  <input
+                    id="editProductGst"
+                    type="number"
+                    required=""
+                    placeholder="18"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+              </div>
+
+              <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px"
+              >
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Landing Cost (Cost Rs) *</label
+                  >
+                  <input
+                    id="editProductCost"
+                    type="number"
+                    step="0.01"
+                    required=""
+                    placeholder="4200.00"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 4px">
+                  <label
+                    style="
+                      font-size: 11px;
+                      font-weight: 700;
+                      color: #475569;
+                      text-transform: uppercase;
+                    "
+                    >Selling Price (MRP Rs) *</label
+                  >
+                  <input
+                    id="editProductMrp"
+                    type="number"
+                    step="0.01"
+                    required=""
+                    placeholder="5900.00"
+                    style="
+                      width: 100%;
+                      border: 1.5px solid #cbd5e1;
+                      padding: 10px;
+                      border-radius: 6px;
+                      background: #ffffff;
+                      color: #0f172a;
+                      font-size: 13px;
+                      font-family: monospace;
+                    "
+                  />
+                </div>
+              </div>
+
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <label
+                  style="
+                    font-size: 11px;
+                    font-weight: 700;
+                    color: #475569;
+                    text-transform: uppercase;
+                  "
+                  >Warranty or Expiry Date *</label
+                >
+                <input
+                  id="editProductExpiry"
+                  type="text"
+                  placeholder="e.g. 1 Year, 2027-12-31"
+                  style="
+                    width: 100%;
+                    border: 1.5px solid #cbd5e1;
+                    padding: 10px;
+                    border-radius: 6px;
+                    background: #ffffff;
+                    color: #0f172a;
+                    font-size: 13px;
+                  "
+                />
+              </div>
+
+              <!-- Visual Product mockup layout inside Item Master mimicking Reference Image 3 -->
+              <div
+                style="
+                  background: rgba(16, 185, 129, 0.05);
+                  border: 1px dashed #cbd5e1;
+                  border-radius: 10px;
+                  padding: 10px;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  gap: 10px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="
+                    width: 44px;
+                    height: 44px;
+                    background: #ffffff;
+                    border-radius: 8px;
+                    border: 1px solid #e2e8f0;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 20px;
+                    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+                  "
+                >
+                  💻
+                </div>
+                <div style="text-align: left">
+                  <strong
+                    style="font-size: 12px; color: #0f172a; display: block"
+                    >SKU Image Rendering</strong
+                  >
+                  <span style="font-size: 11px; color: #64748b; display: block"
+                    >High-contrast visual rendering is automatic for the print
+                    layout.</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom controls bar mimicking standard high quality POS suites -->
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              gap: 12px;
+              margin-top: 14px;
+              border-top: 1.5px solid #e2e8f0;
+              padding-top: 20px;
+              flex-wrap: wrap;
+            "
+          >
+            <div>
+              <p
+                style="
+                  font-size: 11px;
+                  color: #64748b;
+                  margin: 0;
+                  line-height: 1.4;
+                "
+              >
+                Verify all parameters prior to committing inventory data cells
+                to master sync engine. * fields represent mandatory SQL keys.
+              </p>
+            </div>
+            <div style="display: flex; gap: 10px; align-items: center">
+              <button
+                class="ghost-button"
+                id="cancelStockEdit"
+                type="button"
+                style="
+                  padding: 10px 20px;
+                  font-weight: 700;
+                  border-color: #cbd5e1;
+                  color: #475569;
+                "
+              >
+                ✕ Abandon
+              </button>
+              <button
+                class="primary-button"
+                type="submit"
+                style="
+                  padding: 10px 28px;
+                  background: linear-gradient(
+                    135deg,
+                    #10b981 0%,
+                    #059669 100%
+                  ) !important;
+                  color: #ffffff;
+                  font-weight: 800;
+                  border: none;
+                  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+                  text-transform: uppercase;
+                  letter-spacing: 0.5px;
+                "
+              >
+                ✓ Commit Item Master
+              </button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Grand Daily Shift Closing Modal in pristine green-white theme -->
+    <div
+      class="receipt-modal"
+      id="dailyClosingModal"
+      aria-hidden="true"
+      style="
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 2500;
+        padding: 20px;
+      "
+    >
+      <div
+        class="receipt-shell"
+        style="
+          max-width: 680px;
+          width: 100%;
+          padding: 28px;
+          background: #ffffff;
+          border-radius: 16px;
+          border: 3px solid #10b981;
+          color: #1e293b;
+          box-shadow: 0 25px 50px -12px rgba(6, 78, 59, 0.4);
+          overflow-y: auto;
+          max-height: 90vh;
+          font-family: &quot;Plus Jakarta Sans&quot;, sans-serif;
+        "
+      >
+        <div
+          style="
+            background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+            padding: 18px 22px;
+            margin: -28px -28px 24px -28px;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+          "
+        >
+          <div style="display: flex; align-items: center; gap: 8px">
+            <span style="font-size: 20px">📊</span>
+            <h2
+              style="
+                margin: 0;
+                color: #ffffff;
+                font-size: 18px;
+                font-weight: 800;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+              "
+            >
+              WeBills Daily Closing Shift Bill
+            </h2>
+          </div>
+          <button
+            class="ghost-button"
+            id="closeDailyClosingModal"
+            type="button"
+            style="
+              color: #ffffff;
+              border-color: rgba(255, 255, 255, 0.4);
+              background: rgba(0, 0, 0, 0.15);
+              padding: 4px 10px;
+              font-weight: 800;
+              font-size: 18px;
+              border-radius: 6px;
+              cursor: pointer;
+            "
+          >
+            ✕ Close
+          </button>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 20px">
+          <!-- Description explaining the feature -->
+          <p
+            style="font-size: 13px; color: #475569; margin: 0; line-height: 1.5"
+          >
+            This summarizes the total business transactions logged on the laptop
+            server database since midnight today for auditing, cash drawers, and
+            tax reconciliations.
+          </p>
+
+          <!-- Metrics Bento row -->
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px">
+            <div
+              style="
+                background: #f0fdf4;
+                border: 1.5px solid #ceead6;
+                border-radius: 10px;
+                padding: 14px;
+              "
+            >
+              <span
+                style="
+                  font-size: 10px;
+                  font-weight: 850;
+                  color: #047857;
+                  text-transform: uppercase;
+                  display: block;
+                "
+                >Today's Grand Sales</span
+              >
+              <strong
+                id="closingSalesSum"
+                style="
+                  font-size: 24px;
+                  font-weight: 800;
+                  color: #0f172a;
+                  font-family: monospace;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >Rs. 0.00</strong
+              >
+            </div>
+            <div
+              style="
+                background: #f0fdf4;
+                border: 1.5px solid #ceead6;
+                border-radius: 10px;
+                padding: 14px;
+              "
+            >
+              <span
+                style="
+                  font-size: 10px;
+                  font-weight: 850;
+                  color: #047857;
+                  text-transform: uppercase;
+                  display: block;
+                "
+                >Total Net Profits</span
+              >
+              <strong
+                id="closingProfitsSum"
+                style="
+                  font-size: 24px;
+                  font-weight: 800;
+                  color: #10b981;
+                  font-family: monospace;
+                  display: block;
+                  margin-top: 4px;
+                "
+                >Rs. 0.00</strong
+              >
+            </div>
+          </div>
+
+          <!-- Secondary fields list row -->
+          <div
+            style="
+              background: #f8fafc;
+              border: 1px solid #e2e8f0;
+              border-radius: 12px;
+              padding: 18px;
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                font-size: 13px;
+                font-weight: 700;
+                color: #475569;
+                border-bottom: 1px solid #e2e8f0;
+                padding-bottom: 6px;
+              "
+            >
+              <span>Total Bills Settled:</span>
+              <span
+                id="closingBillsCount"
+                style="font-family: monospace; color: #0f172a"
+                >0 invoices</span
+              >
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                font-size: 13px;
+                font-weight: 700;
+                color: #475569;
+                border-bottom: 1px solid #e2e8f0;
+                padding-bottom: 6px;
+              "
+            >
+              <span>Trade Sub-Total (Excl GST):</span>
+              <span
+                id="closingSubtotalSum"
+                style="font-family: monospace; color: #0f172a"
+                >Rs. 0.00</span
+              >
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                font-size: 13px;
+                font-weight: 700;
+                color: #475569;
+                border-bottom: 1px solid #e2e8f0;
+                padding-bottom: 6px;
+              "
+            >
+              <span>GST Tax Collected (SGST/CGST):</span>
+              <span
+                id="closingTaxSum"
+                style="font-family: monospace; color: #0f172a"
+                >Rs. 0.00</span
+              >
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                font-size: 13px;
+                font-weight: 700;
+                color: #475569;
+                padding-bottom: 2px;
+              "
+            >
+              <span>Applied Cart Discounts:</span>
+              <span
+                id="closingDiscountSum"
+                style="font-family: monospace; color: #ef4444"
+                >Rs. 0.00</span
+              >
+            </div>
+          </div>
+
+          <!-- NEXT-DAY SALES INTELLIGENCE (Ideas for next day sales) -->
+          <div
+            style="
+              padding: 18px;
+              background: #f0fdf4;
+              border: 2px solid #10b981;
+              border-radius: 12px;
+            "
+          >
+            <strong
+              style="
+                color: #047857;
+                display: block;
+                font-size: 14px;
+                margin-bottom: 8px;
+              "
+              >🧠 Next-Day AI Business Growth Catalyst</strong
+            >
+            <ul
+              style="
+                padding-left: 18px;
+                color: #1e293b;
+                font-size: 13px;
+                line-height: 1.6;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+              "
+            >
+              <li>
+                <strong>Focus high Margin items:</strong> Promote high margin companion
+                products and accessories during tomorrow's peak afternoon hours
+                to boost cart sizes.
+              </li>
+              <li>
+                <strong>Target stock balance:</strong> Set a 5-10% promo bundle
+                on slow-moving products to reduce the stagnant inventory count.
+              </li>
+              <li>
+                <strong>Settle Credit outstanding:</strong> Send automatic
+                outstanding balance collection links on WhatsApp to walk-in
+                credit accounts.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Bottom Button Row -->
+          <div
+            style="
+              display: flex;
+              justify-content: flex-end;
+              gap: 12px;
+              margin-top: 10px;
+              border-top: 1.5px solid #cbd5e1;
+              padding-top: 18px;
+            "
+          >
+            <button
+              class="ghost-button"
+              id="closeDailyClosingBtn"
+              type="button"
+              style="
+                padding: 10px 20px;
+                font-weight: 700;
+                border-color: #cbd5e1;
+                color: #475569;
+              "
+            >
+              Dismiss
+            </button>
+            <button
+              class="primary-button"
+              id="btnExportClosingReport"
+              type="button"
+              style="
+                padding: 10px 24px;
+                background: linear-gradient(
+                  135deg,
+                  #10b981 0%,
+                  #059669 100%
+                ) !important;
+                color: #ffffff;
+                font-weight: 800;
+                border: none;
+                box-shadow: 0 4px 12px rgba(16, 185, 129, 0.35);
+              "
+            >
+              ✓ Export &amp; Print Closing Bill
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Raised Hovering Glass-morphism Product details and stock history panel -->
+    <div
+      id="productDetailGlassPanel"
+      aria-hidden="true"
+      style="
+        display: none;
+        position: fixed;
+        inset: 0;
+        z-index: 40;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(5, 46, 30, 0.45);
+        backdrop-filter: blur(8px);
+        transition: all 0.3s ease;
+      "
+    >
+      <div
+        class="glass-panel"
+        style="
+          backdrop-filter: blur(25px) saturate(200%);
+          background: rgba(255, 255, 255, 0.75);
+          border: 1.5px solid rgba(255, 255, 255, 0.5);
+          border-radius: 20px;
+          box-shadow: 0 30px 60px -15px rgba(5, 46, 30, 0.3);
+          width: min(640px, 100%);
+          max-height: 90vh;
+          overflow-y: auto;
+          padding: 28px;
+          position: relative;
+          transform: scale(0.95);
+          transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        "
+      >
+        <!-- Header close row -->
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            border-b: 1px solid rgba(5, 46, 30, 0.08);
+            padding-bottom: 16px;
+          "
+        >
+          <div>
+            <span
+              id="detailProductPill"
+              class="text-[10px] font-black uppercase tracking-widest px-2 py-0.5 rounded-full"
+              style="background: rgba(5, 150, 105, 0.1); color: var(--blue)"
+              >Product Focus</span
+            >
+            <h2
+              id="detailProductName"
+              class="text-xl font-bold tracking-tight text-slate-900 mt-1"
+              style="font-family: &quot;Plus Jakarta Sans&quot;, sans-serif"
+            >
+              Product Details
+            </h2>
+          </div>
+          <button
+            id="closeProductDetailPanel"
+            type="button"
+            class="text-slate-500 hover:text-slate-800 text-3xl font-light cursor-pointer focus:outline-none"
+            style="
+              background: none;
+              border: none;
+              padding: 0 4px;
+              line-height: 1;
+            "
+          >
+            ×
+          </button>
+        </div>
+
+        <!-- Bento Details sections -->
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 mb-6">
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Barcode ID
+            </p>
+            <p
+              id="detailProductBarcode"
+              class="text-xs font-mono font-bold text-slate-800 mt-1"
+            >
+              456019231122
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Serial/Batch
+            </p>
+            <p
+              id="detailProductBatch"
+              class="text-xs font-mono font-bold text-slate-800 mt-1"
+            >
+              SN-928122-Z790
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Current Stock
+            </p>
+            <p
+              id="detailProductStock"
+              class="text-xs font-bold text-slate-800 mt-1"
+            >
+              <span class="text-lg" style="color: var(--blue)">18</span> units
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Selling Price(MRP)
+            </p>
+            <p
+              id="detailProductMrp"
+              class="text-xs font-mono font-bold text-slate-800 mt-1"
+            >
+              Rs 28,500.00
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Landing Cost (Rs)
+            </p>
+            <p
+              id="detailProductCost"
+              class="text-xs font-mono font-bold text-slate-800 mt-1"
+            >
+              Rs 22,100.00
+            </p>
+          </div>
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.45);
+              border: 1px solid rgba(255, 255, 255, 0.4);
+              border-radius: 12px;
+              padding: 12px;
+              box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.01);
+            "
+          >
+            <p
+              class="text-[10px] text-slate-500 font-bold uppercase tracking-wider"
+            >
+              Warranty Status
+            </p>
+            <p
+              id="detailProductWarranty"
+              class="text-xs font-bold text-slate-800 mt-1"
+            >
+              3 Years Brand
+            </p>
+          </div>
+        </div>
+
+        <!-- Product Stock Velocity timeline & visual graph -->
+        <div
+          style="
+            background: rgba(255, 255, 255, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 20px -2px rgba(5, 46, 30, 0.05);
+          "
+        >
+          <div
+            style="
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+              margin-bottom: 12px;
+            "
+          >
+            <p
+              class="text-xs font-black uppercase tracking-wider text-slate-700"
+            >
+              ⏱️ Stock Audit &amp; Transaction timeline
+            </p>
+            <span
+              class="text-[9px] font-mono font-bold bg-slate-200 text-slate-700 px-1.5 py-0.5 rounded uppercase"
+              >Live Ledger</span
+            >
+          </div>
+          <!-- Micro mini layout to draw stock changes visual records chronologically -->
+          <ul
+            id="detailStockTimeline"
+            class="space-y-2 max-h-[140px] overflow-y-auto pr-1"
+          >
+            <!-- Dynamically populated timelines in app.js -->
+            <li
+              class="flex items-center justify-between text-xs py-1 border-b border-slate-100"
+            >
+              <span style="color: var(--blue)">Initial Stock Setup</span
+              ><strong>+18 units</strong
+              ><small class="font-mono text-slate-400">01 Jun</small>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Footer Actions -->
+        <div
+          style="
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+            border-t: 1px solid rgba(5, 46, 30, 0.08);
+            padding-top: 18px;
+          "
+        >
+          <button
+            id="detailCancelBtn"
+            class="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs rounded-lg transition-colors border border-slate-200 cursor-pointer"
+            type="button"
+          >
+            Close Info
+          </button>
+          <button
+            id="detailEditActionTrigger"
+            class="px-5 py-2 text-white font-semibold text-xs rounded-lg transition-all cursor-pointer shadow-md shadow-emerald-600/20"
+            style="
+              background: linear-gradient(135deg, var(--blue), var(--green));
+              border: none;
+            "
+            type="button"
+          >
+            ✏️ Edit stock details
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <!-- Interactive D3 charts library for dynamic operations visualizations -->
+    <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+    <script src="translations.js"></script>
+    <script src="idbQueue.js"></script>
+    <script src="app.js?v=2.0.0"></script>
+  </body>
+</html>

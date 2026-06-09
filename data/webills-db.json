@@ -1,0 +1,16 @@
+{
+  "products": [],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Walk-in Customer",
+      "phone": "-",
+      "creditLimit": 0,
+      "whatsappOptIn": false
+    }
+  ],
+  "invoices": [],
+  "purchaseEntries": [],
+  "gstPayments": [],
+  "adviceHistory": []
+}

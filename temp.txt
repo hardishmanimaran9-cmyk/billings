@@ -1,0 +1,77 @@
+439:        addEventListener: () => {},
+1018:    btn.addEventListener("click", (e) => {
+1910:        btn.addEventListener("click", () => {
+1949:        btn.addEventListener("click", () => {
+1967:        advSearch.addEventListener("keyup", () => {
+1973:      document.getElementById("btnResetAdvisorSearch")?.addEventListener("click", () => {
+4063:    upiBtn.addEventListener("click", () => {
+4258:  els.voiceLanguage.addEventListener("change", () => {
+4262:  els.startVoice.addEventListener("click", () => recognition.start());
+4502:  els.scanResults.addEventListener("input", (event) => {
+4540:  els.scanResults.addEventListener("click", (event) => {
+4902:els.loginShopCards.addEventListener("click", (event) => {
+4906:els.loginSubmit.addEventListener("click", login);
+4907:els.loginPassword.addEventListener("keydown", (event) => {
+4910:els.loginUsername.addEventListener("keydown", (event) => {
+4913:document.addEventListener("change", (event) => {
+4918:els.logoutButton.addEventListener("click", logout);
+4919:els.signupSubmit.addEventListener("click", createCustomShopAccount);
+4920:els.signupPassword.addEventListener("keydown", (event) => {
+4927:  mobileToggle.addEventListener("click", (e) => {
+4934:document.querySelectorAll("[data-view]").forEach((button) => button.addEventListener("click", () => switchView(button.dataset.view)));
+4936:  button.addEventListener("click", () => setPaymentMode(button.dataset.payment));
+4939:els.addBarcode.addEventListener("click", addBarcode);
+4940:els.barcodeInput.addEventListener("keydown", (event) => {
+4943:els.billRows.addEventListener("click", (event) => {
+4949:els.quickProducts.addEventListener("click", (event) => {
+4955:els.inventorySearch.addEventListener("input", (event) => renderInventory(event.target.value));
+4956:els.newBill.addEventListener("click", newBill);
+4957:els.saveBill.addEventListener("click", () => saveBill().catch((error) => showToast(error.message)));
+4958:els.printBill.addEventListener("click", () => openReceipt());
+4959:els.printBillTop.addEventListener("click", () => openReceipt());
+4960:els.closeReceipt.addEventListener("click", closeReceipt);
+4961:els.modalPrint.addEventListener("click", () => window.print());
+4962:els.modalImage.addEventListener("click", () => downloadReceiptImage().catch((error) => showToast(error.message)));
+4963:els.shareBill.addEventListener("click", () => openWhatsApp("invoice").catch((error) => showToast(error.message)));
+4964:els.modalWhatsApp.addEventListener("click", () => openWhatsApp(state.activeReceiptType).catch((error) => showToast(error.message)));
+4965:els.payGst.addEventListener("click", () => payGstPocket().catch((error) => showToast(error.message)));
+4966:els.parseVoice.addEventListener("click", () => parseVoice().catch((error) => showToast(error.message)));
+4967:els.voiceSample.addEventListener("click", () => {
+4970:els.scanMode.addEventListener("click", (event) => {
+4979:els.billUpload.addEventListener("change", previewUpload);
+4980:els.scanPurchaseBill.addEventListener("click", () => scanUploadedFile().catch((error) => showToast(error.message)));
+4981:els.confirmInventory.addEventListener("click", () => confirmInventory().catch((error) => showToast(error.message)));
+5062:  els.customerSearchInput.addEventListener("focus", () => {
+5067:  els.customerSearchInput.addEventListener("input", () => {
+5075:  els.customerComboDropdown.addEventListener("click", (event) => {
+5085:  els.clearCustomerBtn.addEventListener("click", () => {
+5092:document.addEventListener("click", (event) => {
+5102:  els.featureQuickSearch.addEventListener("input", () => {
+5108:  els.featureTabList.addEventListener("click", (event) => {
+5125:  els.featurePageContainer.addEventListener("click", (event) => {
+5193:els.cancelInvoice.addEventListener("click", () => cancelSavedInvoice().catch((error) => {
+5198:els.invoiceHistory.addEventListener("click", (event) => {
+5217:  bhSearch.addEventListener("input", () => {
+5226:    btn.addEventListener("click", () => {
+5238:els.runAdvisor.addEventListener("click", () => runOwnerAdvisor(true).catch((error) => showToast(error.message)));
+5239:els.templateSelect.addEventListener("change", () => {
+5245:  refreshRecsBtn.addEventListener("click", () => {
+5254:  els.splash.addEventListener("click", () => els.splash.classList.add("hide"));
+5301:document.addEventListener("click", (e) => {
+5383:  saveBtn.addEventListener("click", saveShopProfile);
+5544:document.getElementById("closeProductDetailPanel")?.addEventListener("click", closeProductDetailsGlassPanel);
+5545:document.getElementById("detailCancelBtn")?.addEventListener("click", closeProductDetailsGlassPanel);
+5546:document.getElementById("detailEditActionTrigger")?.addEventListener("click", () => {
+5608:if (cancelEditBtn) cancelEditBtn.addEventListener("click", closeStockEditModal);
+5611:if (closeIconBtn) closeIconBtn.addEventListener("click", closeStockEditModal);
+5615:  addNewProductBtn.addEventListener("click", () => {
+5622:  editForm.addEventListener("submit", async (e) => {
+5701:  refreshPredictionBtn.addEventListener("click", () => {
+5713:  sidebarBrandBlock.addEventListener("click", () => {
+5722:  dbCardIndicator.addEventListener("click", () => {
+5745:  btnTestDb.addEventListener("click", async () => {
+5790:  btnDisconnectDb.addEventListener("click", async () => {
+5890:if (openDailyClosingBtn) openDailyClosingBtn.addEventListener("click", openDailyClosingModal);
+5893:if (closeDailyClosingX) closeDailyClosingX.addEventListener("click", closeDailyClosingModal);
+5896:if (closeDailyClosingDismiss) closeDailyClosingDismiss.addEventListener("click", closeDailyClosingModal);
+5900:  exportClosingBtn.addEventListener("click", () => {

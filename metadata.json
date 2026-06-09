@@ -1,0 +1,11 @@
+{
+  "name": "Remix: WeBills Pro",
+  "description": "Sales-ready WeBills ShopOS model with live POS, voice, OCR, GST, WhatsApp, and AI feature demos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
